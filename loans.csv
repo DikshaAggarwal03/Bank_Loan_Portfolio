@@ -1,0 +1,801 @@
+loan_id,customer_id,branch_id,loan_purpose,loan_amount,interest_rate,tenure_months,emi_amount,application_date,application_status,disbursement_date,loan_status,collateral_type,disbursement_channel,total_amount_paid,outstanding_amount,dpd_days,risk_category
+1,468,3,Gold Loan,485000,10.03,11,46332,2023-03-18,Approved,2023-03-21,Closed,Secured,DSA Partner,509652.0,0.0,0.0,High
+2,239,8,Business Loan,677000,10.63,67,13441,2024-10-31,Approved,2024-11-08,Active,Secured,DSA Partner,13441.0,663559.0,0.0,High
+3,389,7,Business Loan,2562000,10.62,81,44443,2023-09-29,Pending,,,Secured,Branch,,,,
+4,230,2,Home Loan,4157000,9.96,193,43283,2024-07-16,Rejected,,,Secured,Branch,,,,
+5,190,6,Home Loan,6435000,10.45,131,82548,2023-10-29,Rejected,,,Secured,Online,,,,
+6,9,8,Home Loan,2932000,10.3,123,38687,2023-07-31,Approved,2023-08-06,Active,Secured,Branch,657679.0,2274321.0,0.0,High
+7,282,7,Vehicle Loan,1112000,7.0,81,17265,2024-11-07,Approved,2024-11-19,Active,Secured,Branch,17265.0,1094735.0,0.0,Medium
+8,417,3,Vehicle Loan,396000,10.02,40,11686,2024-03-26,Approved,2024-03-31,Active,Secured,Online,105174.0,290826.0,0.0,Medium
+9,381,2,Home Loan,3170000,9.51,164,34604,2024-07-08,Approved,2024-07-22,Active,Secured,Branch,173020.0,2996980.0,0.0,High
+10,392,9,Personal Loan,207000,12.54,46,5690,2024-12-04,Rejected,,,Unsecured,Online,,,,
+11,60,4,Vehicle Loan,1266000,9.63,29,49106,2024-02-09,Rejected,,,Secured,Online,,,,
+12,63,9,Education Loan,699000,11.86,102,10909,2024-08-08,Approved,2024-08-19,Active,Unsecured,DSA Partner,43636.0,655364.0,0.0,Medium
+13,264,3,Agriculture Loan,884000,8.18,24,40053,2023-05-10,Approved,2023-05-13,Active,Secured,DSA Partner,761007.0,122993.0,0.0,Medium
+14,125,3,Gold Loan,444000,10.06,14,33744,2023-11-24,Rejected,,,Secured,DSA Partner,,,,
+15,443,2,Home Loan,7081000,9.73,191,73033,2024-02-11,Approved,2024-02-26,Active,Secured,Branch,730330.0,6350670.0,15.0,High
+16,469,10,Education Loan,738000,12.39,89,12717,2023-04-26,Approved,2023-04-30,Active,Unsecured,DSA Partner,254340.0,483660.0,0.0,Medium
+17,114,2,Vehicle Loan,508000,8.21,30,18788,2023-10-20,Rejected,,,Secured,DSA Partner,,,,
+18,108,7,Personal Loan,592000,11.54,53,14309,2024-05-12,Approved,2024-05-21,Default,Unsecured,Online,28618.0,563382.0,40.0,High
+19,432,7,Home Loan,7024000,10.13,233,69030,2023-12-06,Rejected,,,Secured,Branch,,,,
+20,393,8,Agriculture Loan,324000,10.19,35,10739,2023-01-21,Approved,2023-02-04,Active,Secured,DSA Partner,246997.0,77003.0,0.0,Medium
+21,75,2,Agriculture Loan,543000,9.36,26,23154,2023-05-18,Approved,2023-05-31,Active,Secured,Online,439926.0,103074.0,0.0,Medium
+22,199,10,Education Loan,1748000,11.64,60,38566,2024-03-28,Approved,2024-04-12,Active,Unsecured,DSA Partner,308528.0,1439472.0,0.0,High
+23,434,1,Vehicle Loan,537000,9.59,34,18099,2023-03-09,Approved,2023-03-19,Active,Secured,DSA Partner,380079.0,156921.0,25.0,High
+24,377,1,Home Loan,4583000,10.26,232,45496,2023-07-25,Rejected,,,Secured,Branch,,,,
+25,446,8,Home Loan,7098000,11.11,166,83882,2024-12-22,Approved,2024-12-29,Active,Secured,DSA Partner,0.0,7098000.0,0.0,High
+26,340,1,Personal Loan,236000,12.63,43,6852,2024-08-31,Approved,2024-09-15,Active,Unsecured,Branch,20556.0,215444.0,0.0,High
+27,91,5,Business Loan,4264000,8.86,23,202259,2023-10-19,Approved,2023-10-21,Active,Secured,Branch,2831626.0,1432374.0,0.0,Medium
+28,25,4,Education Loan,1595000,10.59,62,33512,2023-10-03,Pending,,,Unsecured,Online,,,,
+29,327,1,Vehicle Loan,824000,10.15,32,29499,2024-10-24,Approved,2024-11-07,Default,Secured,DSA Partner,0.0,824000.0,82.0,High
+30,122,5,Vehicle Loan,687000,8.02,48,16778,2023-12-24,Approved,2023-12-29,Active,Secured,Online,201336.0,485664.0,0.0,Low
+31,397,10,Home Loan,4432000,10.41,185,48198,2024-11-09,Rejected,,,Secured,DSA Partner,,,,
+32,464,9,Education Loan,1825000,13.16,113,28251,2023-10-17,Approved,2023-10-20,Active,Unsecured,Online,395514.0,1429486.0,11.0,High
+33,319,5,Personal Loan,183000,12.46,57,4269,2024-10-29,Approved,2024-11-02,Active,Unsecured,DSA Partner,4269.0,178731.0,8.0,High
+34,29,10,Personal Loan,319000,12.07,32,11708,2024-11-28,Approved,2024-11-30,Active,Unsecured,Branch,11708.0,307292.0,0.0,High
+35,36,7,Business Loan,4239000,9.28,36,135352,2023-12-18,Pending,,,Secured,Branch,,,,
+36,392,9,Education Loan,598000,12.98,96,10044,2024-11-18,Approved,2024-11-24,Active,Unsecured,Online,10044.0,587956.0,0.0,High
+37,94,5,Home Loan,6654000,10.26,136,82951,2023-09-22,Rejected,,,Secured,Online,,,,
+38,45,3,Agriculture Loan,273000,9.75,33,9464,2024-11-01,Approved,2024-11-08,Active,Secured,Online,9464.0,263536.0,0.0,High
+39,279,6,Personal Loan,430000,9.75,49,10673,2023-10-29,Approved,2023-11-01,Active,Unsecured,Online,149422.0,280578.0,0.0,High
+40,280,10,Home Loan,3234000,8.89,233,29185,2023-07-19,Approved,2023-08-03,Active,Secured,Branch,496145.0,2737855.0,0.0,Medium
+41,381,3,Home Loan,6054000,10.19,145,72758,2023-12-17,Approved,2023-12-28,Active,Secured,DSA Partner,873096.0,5180904.0,0.0,High
+42,437,3,Business Loan,2749000,9.01,74,48555,2023-12-07,Approved,2023-12-11,Active,Secured,Branch,582660.0,2166340.0,0.0,Medium
+43,74,3,Education Loan,1818000,11.56,56,42156,2024-05-16,Rejected,,,Unsecured,Online,,,,
+44,210,3,Education Loan,2389000,9.21,117,31013,2024-03-15,Approved,2024-03-24,Active,Unsecured,Online,279117.0,2109883.0,0.0,Medium
+45,161,1,Gold Loan,223000,12.27,30,8669,2024-06-27,Approved,2024-07-09,NPA,Secured,Online,17338.0,205662.0,206.0,High
+46,430,6,Personal Loan,715000,10.53,18,43115,2024-01-28,Approved,2024-02-03,Active,Unsecured,DSA Partner,474265.0,240735.0,0.0,Medium
+47,248,8,Business Loan,2155000,8.39,79,35594,2023-12-12,Approved,2023-12-24,Active,Secured,Online,427128.0,1727872.0,11.0,Medium
+48,43,4,Home Loan,5243000,10.72,236,53381,2024-02-18,Approved,2024-02-23,Active,Secured,Branch,533810.0,4709190.0,0.0,High
+49,132,9,Home Loan,1649000,11.19,166,19568,2024-12-29,Pending,,,Secured,Branch,,,,
+50,1,5,Business Loan,3626000,9.18,18,216400,2024-08-31,Rejected,,,Secured,Online,,,,
+51,342,1,Home Loan,7803000,9.67,134,95434,2024-03-02,Approved,2024-03-05,Active,Secured,Branch,954340.0,6848660.0,0.0,High
+52,239,1,Personal Loan,460000,11.53,54,10958,2023-04-14,Approved,2023-04-20,Active,Unsecured,DSA Partner,219160.0,240840.0,0.0,High
+53,363,2,Vehicle Loan,494000,10.45,63,10221,2023-05-01,Approved,2023-05-15,Active,Secured,Online,194199.0,299801.0,0.0,High
+54,325,9,Agriculture Loan,600000,8.65,34,19961,2024-12-21,Approved,2024-12-25,Active,Secured,Online,0.0,600000.0,16.0,Medium
+55,425,8,Personal Loan,349000,10.99,12,30843,2023-01-14,Approved,2023-01-17,Closed,Unsecured,Online,370116.0,0.0,0.0,Medium
+56,211,3,Agriculture Loan,918000,10.17,44,25082,2023-03-18,Rejected,,,Secured,Branch,,,,
+57,479,5,Education Loan,1983000,12.79,94,33502,2023-10-31,Approved,2023-11-02,Default,Unsecured,DSA Partner,167510.0,1815490.0,33.0,High
+58,441,6,Business Loan,2957000,10.23,52,70635,2024-03-12,Rejected,,,Secured,Branch,,,,
+59,4,1,Home Loan,7547000,10.0,137,92596,2024-11-10,Rejected,,,Secured,Branch,,,,
+60,349,8,Agriculture Loan,449000,7.86,29,17050,2023-04-06,Approved,2023-04-13,Active,Secured,Online,341000.0,108000.0,0.0,Medium
+61,400,7,Business Loan,2091000,10.42,73,38795,2024-03-07,Approved,2024-03-21,Active,Secured,Branch,349155.0,1741845.0,0.0,High
+62,298,3,Home Loan,7300000,10.09,236,71258,2024-08-27,Approved,2024-09-07,Active,Secured,Online,213774.0,7086226.0,0.0,High
+63,170,10,Home Loan,3710000,10.24,207,38245,2023-05-14,Approved,2023-05-23,Default,Secured,Branch,305960.0,3404040.0,33.0,High
+64,312,6,Home Loan,7777000,8.95,231,70709,2024-11-25,Approved,2024-12-08,Active,Secured,DSA Partner,0.0,7777000.0,0.0,High
+65,60,6,Vehicle Loan,587000,9.37,68,11158,2024-12-18,Approved,2024-12-26,Active,Secured,Online,0.0,587000.0,0.0,High
+66,276,7,Home Loan,5853000,11.9,225,65112,2024-07-25,Rejected,,,Secured,Online,,,,
+67,426,1,Education Loan,1415000,11.39,56,32692,2024-06-01,Rejected,,,Unsecured,DSA Partner,,,,
+68,303,3,Home Loan,7752000,9.77,182,81817,2023-11-25,Approved,2023-12-01,Active,Secured,Branch,1063621.0,6688379.0,0.0,High
+69,301,4,Home Loan,7461000,9.9,176,80514,2024-08-09,Approved,2024-08-24,Active,Secured,Online,322056.0,7138944.0,0.0,High
+70,443,1,Home Loan,2616000,9.84,172,28429,2023-02-06,Approved,2023-02-08,Active,Secured,Online,653867.0,1962133.0,0.0,High
+71,425,5,Gold Loan,217000,8.84,23,10291,2023-07-31,Approved,2023-08-09,Active,Secured,DSA Partner,174947.0,42053.0,0.0,Medium
+72,484,8,Personal Loan,694000,11.66,51,17321,2024-09-06,Approved,2024-09-18,Active,Unsecured,Online,51963.0,642037.0,0.0,High
+73,160,4,Home Loan,3355000,10.01,165,37512,2024-10-10,Rejected,,,Secured,Branch,,,,
+74,467,9,Personal Loan,878000,11.34,18,53273,2023-02-16,Rejected,,,Unsecured,Online,,,,
+75,464,7,Home Loan,4729000,11.45,198,53244,2023-07-20,Approved,2023-08-04,Active,Secured,Branch,905148.0,3823852.0,0.0,High
+76,183,6,Home Loan,2388000,11.19,173,27860,2023-02-17,Rejected,,,Secured,DSA Partner,,,,
+77,91,10,Home Loan,2193000,9.28,234,20307,2024-04-06,Approved,2024-04-17,Active,Secured,Branch,162456.0,2030544.0,5.0,Medium
+78,465,1,Vehicle Loan,620000,9.89,51,14939,2024-08-22,Approved,2024-09-01,Active,Secured,Online,59756.0,560244.0,0.0,High
+79,253,3,Home Loan,7609000,8.39,204,70127,2024-09-06,Approved,2024-09-13,Active,Secured,Online,210381.0,7398619.0,0.0,Medium
+80,387,4,Personal Loan,346000,12.56,33,12453,2023-10-29,Approved,2023-11-02,Active,Unsecured,Online,174342.0,171658.0,0.0,High
+81,239,5,Gold Loan,419000,10.68,23,20226,2023-11-18,Pending,,,Secured,DSA Partner,,,,
+82,31,4,Home Loan,2178000,8.07,199,19886,2023-10-25,Approved,2023-11-06,Active,Secured,DSA Partner,278404.0,1899596.0,0.0,Low
+83,486,9,Vehicle Loan,1387000,10.05,64,28084,2023-11-27,Rejected,,,Secured,Online,,,,
+84,148,9,Vehicle Loan,1236000,9.61,60,26024,2024-11-14,Pending,,,Secured,Online,,,,
+85,482,9,Personal Loan,900000,11.19,39,27633,2023-01-14,Approved,2023-01-16,Active,Unsecured,Branch,635559.0,264441.0,0.0,Medium
+86,147,3,Agriculture Loan,559000,7.6,55,12068,2023-09-14,Approved,2023-09-16,Active,Secured,Online,181020.0,377980.0,0.0,Medium
+87,283,6,Business Loan,4848000,10.62,25,217016,2024-09-22,Rejected,,,Secured,Online,,,,
+88,303,4,Business Loan,4257000,8.88,83,68826,2024-02-03,Approved,2024-02-17,Active,Secured,Online,688260.0,3568740.0,0.0,High
+89,52,7,Personal Loan,946000,12.32,55,22596,2023-11-17,Rejected,,,Unsecured,Branch,,,,
+90,406,5,Home Loan,2891000,9.08,231,26524,2024-03-29,Rejected,,,Secured,DSA Partner,,,,
+91,428,6,Business Loan,1189000,8.14,81,19127,2024-09-09,Approved,2024-09-22,Active,Secured,DSA Partner,57381.0,1131619.0,0.0,Low
+92,14,2,Home Loan,3658000,8.75,142,41444,2024-06-10,Approved,2024-06-12,Active,Secured,Branch,248664.0,3409336.0,0.0,Medium
+93,23,5,Home Loan,2626000,10.75,179,29502,2024-12-27,Rejected,,,Secured,Branch,,,,
+94,46,6,Education Loan,1526000,9.2,116,19907,2024-09-22,Pending,,,Unsecured,Branch,,,,
+95,26,10,Vehicle Loan,378000,8.05,28,14852,2024-12-25,Approved,2024-12-30,Active,Secured,Online,0.0,378000.0,0.0,High
+96,263,7,Vehicle Loan,272000,8.61,49,6603,2023-04-05,Approved,2023-04-10,Active,Secured,Branch,138663.0,133337.0,0.0,Medium
+97,142,10,Vehicle Loan,1250000,10.23,59,27047,2024-10-26,Approved,2024-11-07,Default,Secured,Online,0.0,1250000.0,72.0,High
+98,179,10,Personal Loan,891000,10.82,14,68030,2024-11-29,Rejected,,,Unsecured,Branch,,,,
+99,10,2,Personal Loan,84000,11.15,46,2252,2023-10-17,Approved,2023-10-27,Active,Unsecured,Online,31528.0,52472.0,0.0,Medium
+100,144,8,Home Loan,7280000,9.66,234,69204,2024-10-29,Approved,2024-11-08,Active,Secured,DSA Partner,69204.0,7210796.0,0.0,High
+101,383,9,Vehicle Loan,1209000,7.42,64,22931,2023-03-09,Approved,2023-03-21,Active,Secured,DSA Partner,481551.0,727449.0,0.0,Low
+102,202,4,Vehicle Loan,469000,10.21,68,9112,2024-03-21,Approved,2024-03-24,Active,Secured,Online,82008.0,386992.0,0.0,Medium
+103,133,1,Home Loan,4323000,8.56,126,52121,2023-07-02,Rejected,,,Secured,Online,,,,
+104,460,10,Gold Loan,100000,8.81,35,3250,2023-09-22,Approved,2023-10-01,Active,Secured,Branch,48750.0,51250.0,0.0,Medium
+105,304,2,Vehicle Loan,600000,10.99,65,12290,2024-09-25,Approved,2024-10-08,Active,Secured,Branch,24580.0,575420.0,0.0,High
+106,65,9,Home Loan,5815000,10.34,220,59048,2024-12-03,Approved,2024-12-06,Active,Secured,Branch,0.0,5815000.0,0.0,High
+107,380,1,Vehicle Loan,304000,8.09,58,6350,2023-08-14,Approved,2023-08-22,Active,Secured,DSA Partner,101600.0,202400.0,0.0,Medium
+108,341,3,Personal Loan,626000,11.3,58,14056,2024-10-25,Approved,2024-10-27,Active,Unsecured,Branch,28112.0,597888.0,0.0,Medium
+109,139,10,Education Loan,2449000,11.57,104,37399,2024-07-14,Rejected,,,Unsecured,Branch,,,,
+110,491,6,Home Loan,5021000,10.38,235,50043,2024-10-23,Rejected,,,Secured,Branch,,,,
+111,433,3,Personal Loan,447000,10.22,28,18010,2023-07-18,Approved,2023-07-30,Active,Unsecured,Online,306170.0,140830.0,0.0,Medium
+112,415,9,Vehicle Loan,1220000,7.67,59,24886,2023-03-16,Approved,2023-03-19,Active,Secured,Online,522606.0,697394.0,0.0,Low
+113,201,6,Personal Loan,854000,11.32,54,20256,2024-11-02,Approved,2024-11-08,Active,Unsecured,Online,20256.0,833744.0,0.0,Medium
+114,262,6,Education Loan,1485000,11.18,75,27605,2024-12-11,Approved,2024-12-22,Active,Unsecured,Branch,0.0,1485000.0,0.0,Medium
+115,408,1,Personal Loan,244000,12.71,26,10785,2024-12-30,Rejected,,,Unsecured,Branch,,,,
+116,500,6,Home Loan,5034000,11.55,213,55691,2023-12-06,Rejected,,,Secured,Online,,,,
+117,498,6,Business Loan,4524000,9.81,74,81722,2024-07-18,Approved,2024-07-30,Active,Secured,DSA Partner,408610.0,4115390.0,0.0,High
+118,337,9,Home Loan,2288000,9.67,213,22510,2024-10-03,Approved,2024-10-06,Active,Secured,Branch,45020.0,2242980.0,0.0,High
+119,358,10,Education Loan,2074000,11.97,111,30983,2023-08-06,Rejected,,,Unsecured,Online,,,,
+120,367,9,Gold Loan,83000,10.51,23,4000,2024-04-28,Approved,2024-05-02,Active,Secured,Online,32000.0,51000.0,8.0,High
+121,141,5,Home Loan,7242000,10.42,184,78976,2024-06-06,Approved,2024-06-13,Active,Secured,DSA Partner,473856.0,6768144.0,0.0,High
+122,229,10,Business Loan,2769000,7.97,77,46053,2023-05-24,Approved,2023-05-28,Active,Secured,DSA Partner,875007.0,1893993.0,0.0,Medium
+123,286,8,Agriculture Loan,172000,9.55,14,13031,2023-08-13,Approved,2023-08-18,Closed,Secured,Branch,182434.0,0.0,0.0,Medium
+124,11,1,Education Loan,358000,9.78,102,5181,2024-01-05,Approved,2024-01-14,Active,Unsecured,Branch,56991.0,301009.0,2.0,Medium
+125,181,9,Education Loan,2021000,12.36,71,40270,2023-09-27,Approved,2023-10-08,Active,Unsecured,Online,604050.0,1416950.0,0.0,High
+126,420,2,Vehicle Loan,900000,11.06,48,23287,2023-08-17,Approved,2023-08-24,Active,Secured,Online,372592.0,527408.0,0.0,High
+127,351,10,Home Loan,6020000,8.93,232,54569,2023-05-23,Approved,2023-05-28,Active,Secured,Branch,1036811.0,4983189.0,0.0,Medium
+128,168,3,Personal Loan,323000,12.05,57,7469,2023-05-02,Pending,,,Unsecured,Branch,,,,
+129,29,6,Business Loan,4642000,10.35,73,85959,2024-11-22,Approved,2024-11-27,Active,Secured,Branch,85959.0,4556041.0,0.0,High
+130,372,1,Home Loan,6740000,10.78,195,73376,2023-06-14,Approved,2023-06-24,NPA,Secured,Branch,513632.0,6226368.0,119.0,High
+131,494,3,Vehicle Loan,1143000,10.7,49,28894,2024-09-05,Rejected,,,Secured,Online,,,,
+132,87,5,Agriculture Loan,896000,9.67,25,39714,2024-04-04,Approved,2024-04-13,Active,Secured,Branch,317712.0,578288.0,0.0,Medium
+133,127,3,Business Loan,1230000,10.78,35,41112,2024-09-30,Rejected,,,Secured,Branch,,,,
+134,336,6,Agriculture Loan,145000,10.11,50,3565,2024-08-27,Approved,2024-09-04,Active,Secured,Online,10695.0,134305.0,0.0,Medium
+135,209,9,Business Loan,2698000,8.4,31,97119,2024-09-12,Approved,2024-09-21,Active,Secured,Online,291357.0,2406643.0,0.0,Medium
+136,122,9,Business Loan,3846000,7.0,23,179172,2024-05-08,Approved,2024-05-19,Active,Secured,Online,1254204.0,2591796.0,1.0,Medium
+137,172,7,Vehicle Loan,713000,9.54,47,18240,2023-02-14,Rejected,,,Secured,Branch,,,,
+138,372,8,Business Loan,3209000,10.42,60,68846,2023-12-25,Approved,2024-01-07,Active,Secured,Branch,757306.0,2451694.0,0.0,High
+139,407,3,Personal Loan,446000,11.68,26,19498,2023-03-27,Approved,2023-04-06,Active,Unsecured,Online,409458.0,36542.0,0.0,High
+140,97,1,Education Loan,737000,11.61,51,18376,2024-06-16,Approved,2024-06-28,Active,Unsecured,Branch,110256.0,626744.0,0.0,High
+141,126,3,Vehicle Loan,1114000,9.16,61,22911,2023-09-17,Approved,2023-09-27,Active,Secured,DSA Partner,343665.0,770335.0,0.0,Medium
+142,4,7,Business Loan,1723000,9.53,64,34445,2024-07-19,Rejected,,,Secured,Online,,,,
+143,150,6,Vehicle Loan,330000,11.51,54,7858,2023-09-17,Rejected,,,Secured,Online,,,,
+144,360,7,Business Loan,4141000,10.97,27,173772,2023-08-24,Approved,2023-09-06,Active,Secured,Branch,2780352.0,1360648.0,0.0,High
+145,264,6,Business Loan,2740000,10.41,18,165074,2023-06-14,Approved,2023-06-26,NPA,Secured,Online,660296.0,2079704.0,165.0,High
+146,176,10,Vehicle Loan,1072000,10.02,28,43094,2023-09-27,Approved,2023-09-30,Active,Secured,DSA Partner,646410.0,425590.0,0.0,High
+147,471,10,Education Loan,1499000,10.81,72,28386,2024-12-29,Rejected,,,Unsecured,Branch,,,,
+148,75,3,Education Loan,1991000,10.16,92,31240,2023-01-11,Approved,2023-01-23,Active,Unsecured,Branch,718520.0,1272480.0,0.0,Medium
+149,168,10,Vehicle Loan,783000,9.61,68,14978,2023-08-26,Approved,2023-09-07,Default,Secured,DSA Partner,89868.0,693132.0,31.0,High
+150,247,2,Agriculture Loan,530000,13.11,37,17491,2023-12-28,Rejected,,,Secured,Branch,,,,
+151,371,4,Vehicle Loan,1082000,10.94,71,20766,2024-12-21,Approved,2024-12-24,Active,Secured,DSA Partner,0.0,1082000.0,0.0,High
+152,232,6,Personal Loan,262000,11.61,29,10404,2023-08-20,Approved,2023-08-25,Active,Unsecured,Branch,166464.0,95536.0,0.0,High
+153,494,7,Vehicle Loan,1395000,12.12,59,31500,2023-03-16,Approved,2023-03-23,Active,Secured,Branch,661500.0,733500.0,0.0,High
+154,245,9,Business Loan,1941000,10.51,44,53348,2024-12-11,Approved,2024-12-19,Active,Secured,Branch,0.0,1941000.0,0.0,High
+155,117,8,Business Loan,4597000,11.23,15,329909,2024-05-08,Approved,2024-05-11,Active,Secured,Online,2309363.0,2287637.0,26.0,High
+156,70,4,Business Loan,4313000,9.83,64,86861,2023-12-28,Approved,2023-12-30,Active,Secured,Branch,1042332.0,3270668.0,0.0,High
+157,41,6,Home Loan,6098000,10.7,239,61776,2023-07-02,Approved,2023-07-09,Active,Secured,DSA Partner,1111968.0,4986032.0,0.0,High
+158,35,4,Vehicle Loan,1128000,9.72,36,36249,2023-08-29,Rejected,,,Secured,DSA Partner,,,,
+159,268,4,Personal Loan,587000,10.67,27,24550,2024-09-25,Approved,2024-10-09,Active,Unsecured,DSA Partner,49100.0,537900.0,0.0,High
+160,60,8,Education Loan,215000,10.27,105,3111,2023-02-13,Rejected,,,Unsecured,Branch,,,,
+161,417,6,Vehicle Loan,1223000,10.06,80,21044,2024-08-11,Rejected,,,Secured,Online,,,,
+162,95,9,Personal Loan,55000,9.26,26,2342,2024-08-13,Approved,2024-08-23,Active,Unsecured,Branch,9368.0,45632.0,16.0,Medium
+163,257,6,Personal Loan,622000,13.0,55,15070,2023-06-28,Approved,2023-07-01,Active,Unsecured,Branch,271260.0,350740.0,0.0,High
+164,194,4,Personal Loan,309000,10.35,18,18607,2023-11-30,Approved,2023-12-15,Active,Unsecured,Branch,223284.0,85716.0,0.0,High
+165,50,10,Personal Loan,882000,12.6,23,43364,2024-05-25,Approved,2024-06-02,Active,Unsecured,Branch,303548.0,578452.0,0.0,High
+166,419,8,Home Loan,5304000,7.79,136,58835,2024-08-12,Approved,2024-08-27,Active,Secured,Online,235340.0,5068660.0,0.0,Medium
+167,252,7,Home Loan,4754000,10.89,222,49851,2023-06-03,Approved,2023-06-05,Active,Secured,DSA Partner,947169.0,3806831.0,0.0,High
+168,463,9,Vehicle Loan,1237000,8.59,44,32872,2024-05-13,Approved,2024-05-23,Active,Secured,Online,230104.0,1006896.0,0.0,Low
+169,400,1,Home Loan,7273000,10.58,152,87047,2024-05-02,Rejected,,,Secured,Branch,,,,
+170,463,6,Personal Loan,876000,10.94,35,29346,2024-07-27,Approved,2024-08-10,Active,Unsecured,Branch,117384.0,758616.0,0.0,Low
+171,485,10,Home Loan,2810000,9.01,193,27617,2024-10-27,Approved,2024-10-31,Active,Secured,Online,55234.0,2754766.0,0.0,Medium
+172,255,8,Business Loan,2470000,8.75,69,45681,2023-03-22,Approved,2023-03-28,Active,Secured,Online,959301.0,1510699.0,5.0,Medium
+173,213,6,Vehicle Loan,1391000,10.25,63,28642,2024-08-08,Approved,2024-08-11,Default,Secured,Branch,28642.0,1362358.0,51.0,High
+174,300,5,Business Loan,4813000,11.31,62,102861,2023-10-05,Rejected,,,Secured,Online,,,,
+175,121,6,Business Loan,633000,9.71,78,10975,2024-04-06,Approved,2024-04-10,Active,Secured,Online,87800.0,545200.0,0.0,High
+176,253,2,Home Loan,4349000,8.94,170,45197,2023-04-16,Approved,2023-04-25,Active,Secured,Online,903940.0,3445060.0,0.0,Medium
+177,38,2,Home Loan,5166000,10.52,199,54965,2023-06-09,Approved,2023-06-17,Active,Secured,Branch,989370.0,4176630.0,0.0,High
+178,317,3,Home Loan,7465000,8.8,227,67618,2023-06-24,Approved,2023-07-06,Active,Secured,Online,1217124.0,6247876.0,0.0,Low
+179,22,9,Agriculture Loan,596000,9.01,47,15096,2024-03-31,Approved,2024-04-13,Active,Secured,Online,120768.0,475232.0,0.0,Medium
+180,476,10,Vehicle Loan,1325000,7.78,64,25360,2024-10-16,Approved,2024-10-23,Active,Secured,Branch,50720.0,1274280.0,0.0,Low
+181,168,6,Personal Loan,357000,11.72,21,18885,2023-11-07,Approved,2023-11-17,Active,Unsecured,Branch,245505.0,111495.0,0.0,High
+182,368,9,Home Loan,4507000,8.79,238,40067,2024-05-18,Rejected,,,Secured,Online,,,,
+183,78,1,Business Loan,521000,9.04,49,12755,2024-09-03,Approved,2024-09-05,Active,Secured,Online,38265.0,482735.0,0.0,Medium
+184,367,7,Personal Loan,850000,11.29,57,19334,2024-10-23,Approved,2024-10-31,Active,Unsecured,Branch,38668.0,811332.0,0.0,High
+185,440,10,Business Loan,3854000,9.03,46,99429,2023-10-19,Approved,2023-10-29,Active,Secured,Branch,1392006.0,2461994.0,0.0,Low
+186,191,3,Personal Loan,356000,10.9,52,8620,2024-04-11,Rejected,,,Unsecured,Branch,,,,
+187,279,10,Vehicle Loan,884000,10.51,44,24296,2023-01-20,Approved,2023-01-30,NPA,Secured,Branch,315848.0,568152.0,235.0,High
+188,171,8,Business Loan,671000,10.59,41,19576,2023-04-03,Approved,2023-04-12,Active,Secured,Online,391520.0,279480.0,0.0,High
+189,55,6,Vehicle Loan,1174000,9.64,74,21106,2023-02-02,Approved,2023-02-17,Active,Secured,Online,464332.0,709668.0,0.0,Medium
+190,69,2,Vehicle Loan,448000,7.75,35,14342,2023-07-16,Rejected,,,Secured,Branch,,,,
+191,54,7,Gold Loan,220000,9.98,9,25472,2023-09-12,Approved,2023-09-21,Closed,Secured,DSA Partner,229248.0,0.0,0.0,Medium
+192,286,4,Vehicle Loan,1163000,8.69,73,20568,2023-04-07,Approved,2023-04-12,Active,Secured,DSA Partner,411360.0,751640.0,22.0,Medium
+193,121,3,Education Loan,365000,10.81,41,10687,2024-07-16,Approved,2024-07-22,Active,Unsecured,DSA Partner,53435.0,311565.0,0.0,High
+194,138,4,Agriculture Loan,863000,8.58,27,35261,2024-10-10,Approved,2024-10-12,Active,Secured,Branch,70522.0,792478.0,0.0,Medium
+195,416,4,Home Loan,2889000,7.38,125,33190,2024-08-18,Approved,2024-08-27,Active,Secured,Branch,132760.0,2756240.0,0.0,Low
+196,53,3,Vehicle Loan,510000,10.21,67,10018,2024-09-25,Approved,2024-10-09,Active,Secured,Branch,20036.0,489964.0,0.0,High
+197,449,9,Business Loan,1986000,9.77,28,79607,2024-05-14,Approved,2024-05-24,Active,Secured,DSA Partner,557249.0,1428751.0,0.0,High
+198,316,4,Home Loan,2308000,7.98,168,22853,2024-01-02,Approved,2024-01-08,Active,Secured,Online,251383.0,2056617.0,0.0,Medium
+199,293,9,Business Loan,1119000,9.72,36,35960,2024-08-03,Approved,2024-08-10,Active,Secured,DSA Partner,143840.0,975160.0,0.0,High
+200,497,9,Home Loan,5271000,9.14,187,52963,2023-06-08,Approved,2023-06-23,Active,Secured,Online,953334.0,4317666.0,0.0,High
+201,218,9,Personal Loan,499000,11.62,23,24305,2023-01-20,Pending,,,Unsecured,Branch,,,,
+202,449,10,Personal Loan,572000,11.16,58,12804,2023-03-06,Pending,,,Unsecured,Online,,,,
+203,119,7,Home Loan,2770000,9.36,207,27014,2024-05-24,Pending,,,Secured,Branch,,,,
+204,325,5,Personal Loan,520000,10.9,53,12405,2023-11-26,Approved,2023-12-06,Active,Unsecured,Branch,161265.0,358735.0,0.0,Medium
+205,368,1,Home Loan,1877000,9.74,182,19776,2023-07-16,Approved,2023-07-27,Active,Secured,Online,336192.0,1540808.0,0.0,Low
+206,430,10,Personal Loan,66000,12.23,35,2251,2023-08-15,Approved,2023-08-18,Default,Unsecured,Online,22510.0,43490.0,72.0,High
+207,148,2,Vehicle Loan,575000,10.5,64,11771,2023-03-04,Approved,2023-03-17,Active,Secured,Online,247191.0,327809.0,0.0,High
+208,193,1,Gold Loan,391000,9.14,14,29550,2024-06-25,Approved,2024-06-28,Active,Secured,DSA Partner,177300.0,213700.0,3.0,Medium
+209,229,2,Home Loan,2020000,8.78,149,22308,2024-06-28,Approved,2024-07-03,Active,Secured,DSA Partner,133848.0,1886152.0,0.0,Medium
+210,464,9,Business Loan,801000,11.41,65,16577,2023-04-19,Rejected,,,Secured,Online,,,,
+211,5,8,Business Loan,4164000,12.24,66,87001,2023-04-17,Approved,2023-04-21,Active,Secured,Branch,1740020.0,2423980.0,0.0,High
+212,350,10,Vehicle Loan,1318000,9.96,46,34586,2023-11-19,Approved,2023-11-26,Active,Secured,Branch,449618.0,868382.0,0.0,High
+213,20,6,Education Loan,1252000,11.39,108,18582,2024-07-12,Approved,2024-07-26,Active,Unsecured,DSA Partner,92910.0,1159090.0,0.0,Medium
+214,345,8,Agriculture Loan,387000,11.04,12,34210,2023-02-05,Rejected,,,Secured,Online,,,,
+215,3,9,Home Loan,2973000,9.12,233,27266,2023-11-06,Approved,2023-11-11,Active,Secured,DSA Partner,354458.0,2618542.0,0.0,High
+216,28,5,Gold Loan,313000,8.7,22,15443,2024-07-23,Approved,2024-08-03,Active,Secured,Branch,77215.0,235785.0,0.0,Medium
+217,145,5,Personal Loan,764000,9.99,49,19051,2023-09-13,Approved,2023-09-27,Active,Unsecured,DSA Partner,285765.0,478235.0,0.0,Low
+218,45,2,Business Loan,2147000,10.39,73,39801,2023-06-27,Approved,2023-07-10,Active,Secured,Online,716418.0,1430582.0,27.0,High
+219,413,5,Home Loan,7290000,9.78,223,71038,2024-08-13,Approved,2024-08-27,NPA,Secured,DSA Partner,142076.0,7147924.0,269.0,High
+220,270,7,Personal Loan,530000,10.39,19,30372,2023-08-21,Approved,2023-09-05,Active,Unsecured,Online,485952.0,44048.0,0.0,Medium
+221,151,1,Personal Loan,580000,10.77,14,44271,2023-11-23,Approved,2023-11-27,Active,Unsecured,Branch,575523.0,4477.0,0.0,High
+222,131,7,Agriculture Loan,486000,8.63,60,10001,2024-09-01,Approved,2024-09-04,Active,Secured,Branch,30003.0,455997.0,0.0,Medium
+223,3,6,Home Loan,3019000,8.94,193,29543,2023-02-20,Approved,2023-02-26,Active,Secured,Online,649946.0,2369054.0,0.0,High
+224,111,3,Vehicle Loan,955000,8.99,36,30364,2024-05-14,Approved,2024-05-25,Active,Secured,Online,212548.0,742452.0,20.0,Medium
+225,379,4,Home Loan,5155000,10.7,219,53642,2024-03-16,Approved,2024-03-27,Default,Secured,Branch,268210.0,4886790.0,58.0,High
+226,361,4,Personal Loan,326000,12.29,50,8363,2024-11-02,Approved,2024-11-08,Active,Unsecured,DSA Partner,8363.0,317637.0,0.0,High
+227,160,8,Education Loan,348000,11.46,92,5701,2023-02-15,Rejected,,,Unsecured,Branch,,,,
+228,302,6,Home Loan,7671000,10.79,213,81011,2023-03-29,Approved,2023-03-31,Default,Secured,DSA Partner,891121.0,6779879.0,40.0,High
+229,57,5,Home Loan,1530000,9.77,208,15287,2023-04-24,Approved,2023-05-03,Active,Secured,Branch,305740.0,1224260.0,0.0,High
+230,350,9,Vehicle Loan,1308000,8.81,40,37855,2024-07-15,Approved,2024-07-28,Active,Secured,Branch,189275.0,1118725.0,0.0,High
+231,19,10,Gold Loan,145000,10.3,22,7260,2023-02-14,Approved,2023-02-16,Closed,Secured,Online,159720.0,0.0,0.0,High
+232,492,10,Personal Loan,924000,11.65,41,27426,2024-11-01,Rejected,,,Unsecured,Branch,,,,
+233,297,5,Education Loan,1031000,10.92,120,14155,2024-01-04,Rejected,,,Unsecured,Branch,,,,
+234,54,7,Personal Loan,338000,10.88,36,11046,2024-06-04,Rejected,,,Unsecured,Branch,,,,
+235,450,6,Vehicle Loan,1098000,11.15,62,23377,2024-06-28,Approved,2024-07-03,Active,Secured,Online,140262.0,957738.0,0.0,High
+236,73,1,Personal Loan,583000,11.78,45,16089,2023-11-09,Approved,2023-11-17,Active,Unsecured,Branch,209157.0,373843.0,0.0,High
+237,375,5,Personal Loan,796000,9.25,44,21400,2023-10-10,Pending,,,Unsecured,Online,,,,
+238,441,7,Gold Loan,279000,10.63,32,10051,2023-01-31,Rejected,,,Secured,DSA Partner,,,,
+239,267,4,Home Loan,4316000,10.85,234,44430,2024-02-07,Approved,2024-02-10,Active,Secured,Online,444300.0,3871700.0,17.0,High
+240,495,4,Personal Loan,743000,12.85,48,19877,2023-06-06,Approved,2023-06-12,Active,Unsecured,Branch,357786.0,385214.0,0.0,High
+241,176,3,Education Loan,1850000,11.0,61,39728,2023-05-22,Approved,2023-06-04,Active,Unsecured,DSA Partner,754832.0,1095168.0,0.0,High
+242,358,3,Education Loan,1278000,11.12,108,18776,2023-06-11,Approved,2023-06-21,Active,Unsecured,Branch,337968.0,940032.0,0.0,High
+243,22,3,Business Loan,4426000,10.09,52,105426,2024-02-28,Rejected,,,Secured,Branch,,,,
+244,491,5,Home Loan,7108000,10.29,144,86141,2023-04-20,Approved,2023-04-22,Active,Secured,Online,1722820.0,5385180.0,0.0,High
+245,221,10,Personal Loan,68000,11.63,26,2971,2023-08-25,Rejected,,,Unsecured,Branch,,,,
+246,492,8,Home Loan,2950000,10.04,228,29024,2024-09-11,Approved,2024-09-23,Active,Secured,Online,87072.0,2862928.0,0.0,High
+247,268,3,Home Loan,2409000,9.72,124,30862,2024-02-23,Rejected,,,Secured,Branch,,,,
+248,336,5,Agriculture Loan,894000,8.86,26,37916,2024-11-18,Rejected,,,Secured,Online,,,,
+249,378,2,Home Loan,3505000,9.77,176,37547,2024-09-23,Approved,2024-09-30,Active,Secured,Branch,112641.0,3392359.0,0.0,High
+250,206,1,Education Loan,710000,10.2,84,11860,2023-11-17,Approved,2023-11-30,Active,Unsecured,DSA Partner,154180.0,555820.0,0.0,Medium
+251,321,1,Vehicle Loan,350000,7.45,52,7896,2024-04-12,Pending,,,Secured,Branch,,,,
+252,120,4,Vehicle Loan,973000,9.06,49,23830,2023-02-10,Approved,2023-02-20,Active,Secured,Branch,524260.0,448740.0,0.0,Medium
+253,52,5,Business Loan,3656000,11.07,48,94615,2024-04-17,Approved,2024-04-23,Active,Secured,DSA Partner,756920.0,2899080.0,0.0,High
+254,190,8,Gold Loan,454000,10.8,20,24905,2023-04-03,Rejected,,,Secured,Branch,,,,
+255,484,10,Agriculture Loan,853000,10.35,56,19270,2024-07-13,Approved,2024-07-21,Active,Secured,Online,96350.0,756650.0,0.0,High
+256,435,4,Gold Loan,276000,10.95,8,35931,2023-09-14,Approved,2023-09-26,Closed,Secured,Online,287448.0,0.0,0.0,High
+257,18,2,Home Loan,6413000,9.37,210,62225,2024-04-05,Approved,2024-04-08,Active,Secured,DSA Partner,497800.0,5915200.0,0.0,High
+258,92,10,Agriculture Loan,451000,10.22,36,14599,2024-07-17,Approved,2024-07-31,Default,Secured,Online,29198.0,421802.0,86.0,High
+259,179,3,Home Loan,6387000,8.99,138,74416,2023-07-03,Pending,,,Secured,Branch,,,,
+260,112,5,Personal Loan,844000,11.85,40,25643,2023-10-23,Approved,2023-10-26,Active,Unsecured,Online,359002.0,484998.0,0.0,Medium
+261,485,1,Vehicle Loan,338000,9.62,78,5845,2024-05-25,Approved,2024-05-27,Active,Secured,Online,40915.0,297085.0,0.0,Medium
+262,346,8,Vehicle Loan,1089000,8.57,52,25144,2023-03-23,Approved,2023-03-25,Active,Secured,Online,528024.0,560976.0,0.0,High
+263,487,4,Home Loan,7593000,8.37,138,85863,2023-02-26,Pending,,,Secured,Branch,,,,
+264,143,1,Education Loan,1893000,9.57,113,25481,2023-11-02,Approved,2023-11-05,Active,Unsecured,Branch,356734.0,1536266.0,14.0,Medium
+265,345,5,Education Loan,2142000,10.71,112,30328,2024-08-09,Rejected,,,Unsecured,Branch,,,,
+266,226,8,Business Loan,4482000,8.96,58,95496,2023-02-06,Approved,2023-02-12,Active,Secured,Branch,2100912.0,2381088.0,0.0,Low
+267,181,7,Gold Loan,419000,10.21,8,54400,2023-10-27,Approved,2023-10-30,Closed,Secured,Branch,435200.0,0.0,0.0,High
+268,272,9,Personal Loan,147000,11.92,25,6669,2024-12-13,Approved,2024-12-15,Active,Unsecured,Online,0.0,147000.0,24.0,Medium
+269,28,2,Vehicle Loan,1357000,8.05,68,24918,2024-09-11,Rejected,,,Secured,DSA Partner,,,,
+270,1,5,Vehicle Loan,1148000,11.1,78,20725,2023-11-21,Approved,2023-12-02,Active,Secured,Online,269425.0,878575.0,12.0,High
+271,89,8,Vehicle Loan,1162000,9.82,64,23396,2024-05-24,Approved,2024-05-28,Active,Secured,DSA Partner,163772.0,998228.0,0.0,High
+272,347,1,Home Loan,6069000,10.2,179,66118,2024-10-02,Rejected,,,Secured,Online,,,,
+273,223,4,Business Loan,2638000,8.15,65,50335,2024-02-28,Approved,2024-03-06,Active,Secured,Online,503350.0,2134650.0,0.0,Low
+274,496,5,Personal Loan,899000,11.26,16,60773,2023-11-12,Approved,2023-11-22,Active,Unsecured,Branch,790049.0,108951.0,0.0,High
+275,288,7,Business Loan,2479000,9.48,15,175903,2023-06-29,Approved,2023-07-14,Closed,Secured,Online,2638545.0,0.0,0.0,High
+276,254,8,Business Loan,3429000,9.69,29,133100,2024-05-08,Approved,2024-05-17,Active,Secured,Online,931700.0,2497300.0,18.0,High
+277,1,7,Agriculture Loan,634000,9.16,15,44893,2024-06-17,Approved,2024-06-30,Active,Secured,Branch,269358.0,364642.0,0.0,High
+278,477,6,Business Loan,1525000,10.12,57,33808,2023-03-09,Rejected,,,Secured,Branch,,,,
+279,123,1,Personal Loan,199000,12.58,36,6664,2024-10-03,Approved,2024-10-07,Active,Unsecured,Branch,13328.0,185672.0,0.0,High
+280,383,5,Business Loan,3692000,7.0,52,82517,2024-12-27,Approved,2025-01-04,Active,Secured,Online,0.0,3692000.0,0.0,Low
+281,236,5,Home Loan,2760000,10.26,158,31910,2023-06-29,Approved,2023-07-13,Default,Secured,Branch,191460.0,2568540.0,36.0,High
+282,426,1,Business Loan,1162000,9.05,76,20143,2023-06-07,Approved,2023-06-16,Active,Secured,Branch,362574.0,799426.0,0.0,Medium
+283,319,2,Gold Loan,222000,10.19,36,7183,2024-06-12,Pending,,,Secured,Branch,,,,
+284,436,1,Vehicle Loan,1008000,9.15,69,18841,2024-06-18,Approved,2024-06-24,Active,Secured,DSA Partner,113046.0,894954.0,0.0,Medium
+285,7,6,Vehicle Loan,786000,11.89,26,34440,2023-04-16,Approved,2023-04-28,Active,Secured,Branch,688800.0,97200.0,0.0,High
+286,386,4,Personal Loan,273000,9.24,24,12502,2023-10-21,Approved,2023-10-28,Active,Unsecured,Branch,175028.0,97972.0,0.0,Medium
+287,160,5,Home Loan,1866000,10.59,199,19937,2024-07-27,Approved,2024-08-01,Active,Secured,Branch,99685.0,1766315.0,0.0,High
+288,376,5,Education Loan,2288000,9.56,57,50098,2023-03-14,Approved,2023-03-21,Active,Unsecured,Online,1052058.0,1235942.0,0.0,Medium
+289,405,1,Home Loan,7983000,13.08,126,116819,2023-03-30,Approved,2023-04-03,Active,Secured,DSA Partner,2453199.0,5529801.0,0.0,High
+290,267,8,Education Loan,2301000,10.4,75,41851,2023-12-07,Rejected,,,Unsecured,Online,,,,
+291,72,9,Home Loan,5983000,9.01,238,54031,2024-04-21,Approved,2024-04-24,Active,Secured,Branch,432248.0,5550752.0,0.0,Medium
+292,391,5,Business Loan,3713000,10.58,71,70583,2024-04-26,Approved,2024-05-01,Active,Secured,DSA Partner,564664.0,3148336.0,0.0,High
+293,193,7,Home Loan,7585000,9.24,237,69725,2024-11-12,Approved,2024-11-27,Active,Secured,Branch,69725.0,7515275.0,0.0,Medium
+294,201,2,Personal Loan,521000,10.43,41,15160,2023-06-24,Approved,2023-07-01,Active,Unsecured,Branch,272880.0,248120.0,0.0,Medium
+295,235,2,Personal Loan,146000,11.41,53,3519,2023-03-14,Rejected,,,Unsecured,Online,,,,
+296,334,7,Education Loan,1721000,11.51,66,35315,2024-09-27,Approved,2024-10-01,Active,Unsecured,Branch,105945.0,1615055.0,0.0,High
+297,408,10,Vehicle Loan,1463000,10.89,51,35962,2024-08-03,Rejected,,,Secured,Online,,,,
+298,440,4,Home Loan,6529000,7.24,205,55589,2023-03-21,Approved,2023-04-03,Active,Secured,Online,1167369.0,5361631.0,0.0,Low
+299,198,6,Vehicle Loan,1041000,12.02,76,19631,2024-03-31,Approved,2024-04-08,NPA,Secured,Online,19631.0,1021369.0,396.0,High
+300,479,7,Personal Loan,898000,11.1,53,21511,2024-11-07,Approved,2024-11-12,Active,Unsecured,Online,21511.0,876489.0,0.0,High
+301,457,1,Business Loan,2800000,9.22,31,101850,2024-04-08,Approved,2024-04-16,Active,Secured,Online,814800.0,1985200.0,0.0,Medium
+302,50,6,Personal Loan,306000,11.72,55,7217,2023-11-08,Rejected,,,Unsecured,DSA Partner,,,,
+303,131,6,Agriculture Loan,880000,9.31,49,21657,2023-01-09,Approved,2023-01-19,Active,Secured,Branch,498111.0,381889.0,5.0,Medium
+304,136,9,Agriculture Loan,740000,8.39,12,64504,2024-12-21,Approved,2024-12-28,Active,Secured,Branch,0.0,740000.0,10.0,Medium
+305,23,10,Personal Loan,352000,12.91,32,13060,2024-12-29,Approved,2025-01-06,Active,Unsecured,Online,0.0,352000.0,0.0,High
+306,70,4,Vehicle Loan,1249000,11.89,77,23264,2024-01-04,Rejected,,,Secured,Branch,,,,
+307,244,3,Home Loan,5646000,10.74,129,73965,2024-10-25,Approved,2024-11-07,Active,Secured,DSA Partner,73965.0,5572035.0,0.0,High
+308,149,2,Home Loan,3350000,12.02,223,37632,2024-03-01,Rejected,,,Secured,DSA Partner,,,,
+309,308,10,Agriculture Loan,295000,10.97,51,7263,2023-07-04,Approved,2023-07-12,Active,Secured,Branch,123471.0,171529.0,0.0,High
+310,454,7,Education Loan,2269000,12.15,109,34469,2024-05-25,Rejected,,,Unsecured,Branch,,,,
+311,216,9,Personal Loan,787000,10.21,46,20746,2024-08-13,Approved,2024-08-15,Active,Unsecured,Online,82984.0,704016.0,0.0,Low
+312,3,2,Home Loan,2044000,8.66,213,18819,2024-06-23,Rejected,,,Secured,DSA Partner,,,,
+313,56,5,Vehicle Loan,724000,8.33,29,27648,2024-06-19,Rejected,,,Secured,Branch,,,,
+314,35,8,Education Loan,1131000,12.93,120,16840,2024-11-15,Approved,2024-11-27,Active,Unsecured,Branch,16840.0,1114160.0,0.0,High
+315,167,6,Vehicle Loan,393000,10.3,24,18189,2024-04-25,Approved,2024-05-04,Active,Secured,DSA Partner,145512.0,247488.0,0.0,High
+316,480,5,Personal Loan,609000,12.3,14,46917,2024-12-12,Rejected,,,Unsecured,Online,,,,
+317,410,10,Personal Loan,829000,9.61,52,19554,2024-04-29,Approved,2024-05-10,Active,Unsecured,Online,136878.0,692122.0,0.0,Medium
+318,352,5,Vehicle Loan,1046000,9.01,32,36893,2024-06-01,Approved,2024-06-15,Active,Secured,Branch,221358.0,824642.0,0.0,Medium
+319,440,5,Home Loan,2897000,7.61,134,32155,2024-09-10,Approved,2024-09-21,Active,Secured,DSA Partner,96465.0,2800535.0,0.0,Low
+320,334,5,Business Loan,2641000,10.79,42,75778,2024-05-11,Approved,2024-05-21,Active,Secured,DSA Partner,530446.0,2110554.0,11.0,High
+321,445,10,Agriculture Loan,305000,7.65,21,15563,2024-05-22,Approved,2024-05-30,Active,Secured,Online,108941.0,196059.0,0.0,Medium
+322,10,3,Home Loan,4938000,8.05,213,43628,2023-12-20,Approved,2023-12-26,Active,Secured,Online,523536.0,4414464.0,0.0,Medium
+323,127,8,Personal Loan,473000,11.92,59,10632,2024-06-29,Approved,2024-07-11,Active,Unsecured,Online,53160.0,419840.0,0.0,High
+324,15,7,Home Loan,6630000,10.36,238,65736,2024-04-04,Approved,2024-04-11,Active,Secured,Branch,525888.0,6104112.0,22.0,High
+325,8,9,Education Loan,2333000,10.66,91,37488,2024-09-17,Rejected,,,Unsecured,DSA Partner,,,,
+326,316,6,Personal Loan,944000,10.8,18,57042,2023-09-19,Approved,2023-09-27,Active,Unsecured,Online,855630.0,88370.0,0.0,Medium
+327,41,10,Business Loan,3846000,11.24,78,69714,2023-12-12,Rejected,,,Secured,DSA Partner,,,,
+328,163,6,Vehicle Loan,1157000,10.31,67,22785,2023-01-09,Rejected,,,Secured,Branch,,,,
+329,371,2,Vehicle Loan,1490000,10.37,67,29387,2024-04-01,Approved,2024-04-14,Active,Secured,Online,235096.0,1254904.0,0.0,High
+330,253,1,Agriculture Loan,729000,9.9,54,16784,2023-08-11,Rejected,,,Secured,Online,,,,
+331,248,2,Home Loan,6254000,8.6,197,59358,2023-05-14,Approved,2023-05-28,Active,Secured,Branch,1127802.0,5126198.0,0.0,Medium
+332,123,2,Business Loan,3478000,11.01,44,96428,2023-10-29,Approved,2023-11-01,Active,Secured,Online,1349992.0,2128008.0,30.0,High
+333,179,6,Personal Loan,959000,10.75,16,64603,2023-10-11,Pending,,,Unsecured,Branch,,,,
+334,134,6,Agriculture Loan,486000,9.8,28,19487,2023-09-29,Approved,2023-10-02,Active,Secured,Branch,292305.0,193695.0,0.0,Medium
+335,163,8,Home Loan,3064000,9.47,189,31254,2024-03-17,Approved,2024-03-29,Active,Secured,Branch,281286.0,2782714.0,0.0,High
+336,328,2,Home Loan,1696000,9.2,213,16183,2023-09-14,Pending,,,Secured,Branch,,,,
+337,344,8,Home Loan,7863000,9.41,201,77856,2023-01-01,Rejected,,,Secured,Online,,,,
+338,121,5,Home Loan,6757000,8.51,162,70291,2024-02-05,Approved,2024-02-15,Active,Secured,Branch,702910.0,6054090.0,0.0,High
+339,128,2,Vehicle Loan,279000,10.11,24,12888,2024-01-29,Rejected,,,Secured,DSA Partner,,,,
+340,251,8,Home Loan,6922000,8.59,188,67103,2024-01-03,Approved,2024-01-09,Active,Secured,Online,738133.0,6183867.0,21.0,Medium
+341,9,6,Vehicle Loan,803000,8.88,45,21045,2023-03-24,Rejected,,,Secured,Online,,,,
+342,466,5,Education Loan,409000,12.03,58,9333,2024-07-21,Approved,2024-07-29,Active,Unsecured,DSA Partner,46665.0,362335.0,0.0,Medium
+343,220,6,Vehicle Loan,1217000,9.09,80,20340,2024-10-09,Approved,2024-10-14,Active,Secured,DSA Partner,40680.0,1176320.0,0.0,Medium
+344,212,4,Vehicle Loan,735000,9.45,28,29353,2024-07-07,Pending,,,Secured,Online,,,,
+345,178,8,Agriculture Loan,982000,10.33,13,80168,2023-02-07,Approved,2023-02-14,Closed,Secured,Branch,1042184.0,0.0,0.0,High
+346,285,2,Home Loan,4829000,9.98,203,49346,2024-11-14,Approved,2024-11-26,Active,Secured,Online,49346.0,4779654.0,0.0,Medium
+347,82,2,Home Loan,7036000,8.3,138,79295,2024-05-15,Approved,2024-05-24,Active,Secured,Online,555065.0,6480935.0,0.0,Medium
+348,46,3,Home Loan,4805000,7.0,200,40767,2023-02-21,Rejected,,,Secured,DSA Partner,,,,
+349,115,2,Vehicle Loan,831000,9.38,34,27927,2024-08-28,Approved,2024-09-12,Active,Secured,Online,83781.0,747219.0,0.0,Medium
+350,59,2,Business Loan,3830000,8.91,66,73616,2023-12-12,Rejected,,,Secured,DSA Partner,,,,
+351,391,7,Personal Loan,468000,12.56,55,11235,2024-08-12,Approved,2024-08-19,Active,Unsecured,Branch,44940.0,423060.0,0.0,High
+352,4,3,Personal Loan,923000,11.03,19,53166,2023-10-08,Approved,2023-10-16,Default,Unsecured,Branch,318996.0,604004.0,41.0,High
+353,357,10,Home Loan,5259000,10.09,132,66110,2024-10-09,Pending,,,Secured,Online,,,,
+354,279,1,Gold Loan,319000,10.88,8,41519,2023-01-07,Approved,2023-01-10,Closed,Secured,Online,332152.0,0.0,0.0,High
+355,300,5,Personal Loan,463000,12.42,42,13648,2024-12-09,Approved,2024-12-13,Active,Unsecured,Branch,0.0,463000.0,0.0,High
+356,431,3,Education Loan,1488000,11.48,40,44945,2024-09-02,Approved,2024-09-11,Active,Unsecured,Online,134835.0,1353165.0,0.0,High
+357,239,6,Personal Loan,437000,11.57,47,11607,2023-08-30,Approved,2023-09-09,Active,Unsecured,Online,174105.0,262895.0,0.0,High
+358,83,9,Vehicle Loan,925000,8.61,53,21042,2024-10-03,Approved,2024-10-09,Active,Secured,Online,42084.0,882916.0,0.0,Medium
+359,338,8,Vehicle Loan,212000,8.48,34,7036,2024-11-17,Rejected,,,Secured,Branch,,,,
+360,301,6,Personal Loan,279000,12.01,39,8675,2023-09-15,Approved,2023-09-29,Active,Unsecured,Online,130125.0,148875.0,0.0,High
+361,132,9,Home Loan,6260000,10.12,220,62671,2023-01-30,Approved,2023-02-02,Default,Secured,Online,564039.0,5695961.0,59.0,High
+362,183,6,Personal Loan,899000,11.94,59,20218,2024-11-24,Rejected,,,Unsecured,Branch,,,,
+363,384,2,Personal Loan,218000,11.75,18,13268,2023-08-31,Rejected,,,Unsecured,DSA Partner,,,,
+364,181,7,Gold Loan,433000,10.16,8,56207,2024-04-27,Approved,2024-04-29,Closed,Secured,Branch,449656.0,0.0,0.0,High
+365,159,10,Vehicle Loan,998000,7.45,48,24107,2024-01-18,Approved,2024-01-31,Active,Secured,Branch,265177.0,732823.0,12.0,Medium
+366,390,3,Home Loan,5299000,11.56,192,60676,2023-03-03,Approved,2023-03-06,Active,Secured,Online,1334872.0,3964128.0,0.0,High
+367,206,4,Gold Loan,97000,8.4,25,4242,2023-06-10,Pending,,,Secured,Online,,,,
+368,30,10,Gold Loan,298000,10.1,24,13764,2024-07-20,Rejected,,,Secured,Branch,,,,
+369,52,9,Vehicle Loan,1202000,9.0,37,37323,2024-08-28,Approved,2024-09-06,Active,Secured,DSA Partner,111969.0,1090031.0,0.0,High
+370,265,4,Personal Loan,665000,11.85,49,17184,2023-08-16,Rejected,,,Unsecured,Online,,,,
+371,238,3,Gold Loan,317000,10.35,34,10797,2023-01-06,Approved,2023-01-08,Default,Secured,Online,118767.0,198233.0,80.0,High
+372,217,7,Vehicle Loan,842000,9.7,54,19304,2024-12-14,Rejected,,,Secured,Online,,,,
+373,159,4,Home Loan,3949000,8.18,216,34983,2023-01-13,Approved,2023-01-21,Active,Secured,Branch,804609.0,3144391.0,0.0,Medium
+374,420,2,Home Loan,2642000,13.56,205,33168,2023-11-09,Approved,2023-11-18,Active,Secured,DSA Partner,431184.0,2210816.0,0.0,High
+375,174,8,Business Loan,3492000,9.69,63,70936,2023-07-09,Rejected,,,Secured,Branch,,,,
+376,207,8,Business Loan,1377000,9.85,12,120964,2024-10-04,Approved,2024-10-17,Active,Secured,Online,241928.0,1135072.0,0.0,High
+377,444,10,Vehicle Loan,395000,10.08,74,7189,2023-08-01,Rejected,,,Secured,Branch,,,,
+378,369,6,Business Loan,3381000,8.63,19,191019,2024-06-11,Rejected,,,Secured,Online,,,,
+379,329,1,Home Loan,4391000,10.98,166,51540,2024-04-21,Approved,2024-04-28,Active,Secured,Branch,412320.0,3978680.0,0.0,High
+380,371,4,Home Loan,6097000,11.01,162,72436,2023-09-02,Approved,2023-09-14,Active,Secured,DSA Partner,1086540.0,5010460.0,0.0,High
+381,234,4,Business Loan,2540000,10.69,40,75763,2023-11-25,Approved,2023-12-01,Active,Secured,Branch,984919.0,1555081.0,0.0,High
+382,172,6,Vehicle Loan,1063000,10.02,56,23842,2024-06-23,Rejected,,,Secured,Online,,,,
+383,281,9,Business Loan,1435000,9.75,80,24464,2023-10-27,Approved,2023-11-03,Active,Secured,DSA Partner,342496.0,1092504.0,0.0,Medium
+384,208,2,Home Loan,5282000,8.4,233,46036,2024-04-13,Approved,2024-04-21,Active,Secured,Branch,368288.0,4913712.0,10.0,Medium
+385,286,3,Personal Loan,186000,9.24,56,4101,2023-06-01,Approved,2023-06-16,Active,Unsecured,Branch,73818.0,112182.0,0.0,Medium
+386,277,9,Agriculture Loan,217000,7.0,42,5840,2023-12-22,Approved,2024-01-04,Active,Secured,Branch,70080.0,146920.0,0.0,Low
+387,467,4,Gold Loan,358000,11.18,22,18072,2024-10-22,Approved,2024-11-02,Active,Secured,Online,18072.0,339928.0,0.0,High
+388,149,9,Gold Loan,179000,11.99,20,9918,2024-04-13,Approved,2024-04-17,Active,Secured,Branch,79344.0,99656.0,0.0,High
+389,227,8,Personal Loan,959000,11.33,30,36857,2023-02-18,Approved,2023-02-24,Active,Unsecured,Branch,810854.0,148146.0,0.0,Medium
+390,479,9,Personal Loan,713000,15.16,23,35915,2024-12-26,Rejected,,,Unsecured,Online,,,,
+391,348,3,Home Loan,3215000,10.64,134,41098,2023-02-12,Rejected,,,Secured,Online,,,,
+392,39,8,Personal Loan,442000,11.45,23,21494,2023-07-30,Approved,2023-08-01,Active,Unsecured,Branch,365398.0,76602.0,0.0,High
+393,129,3,Vehicle Loan,1473000,11.57,31,55197,2023-01-26,Approved,2023-02-04,Active,Secured,Branch,1269531.0,203469.0,15.0,High
+394,349,9,Agriculture Loan,528000,9.45,33,18231,2024-10-24,Approved,2024-11-02,Active,Secured,Online,18231.0,509769.0,25.0,Medium
+395,382,3,Business Loan,3745000,8.42,68,69442,2023-12-13,Approved,2023-12-26,Active,Secured,Online,833304.0,2911696.0,0.0,Low
+396,17,5,Home Loan,7033000,8.15,199,64550,2023-08-14,Approved,2023-08-17,Active,Secured,Online,1032800.0,6000200.0,0.0,Medium
+397,69,4,Business Loan,3125000,9.2,47,79438,2023-07-20,Approved,2023-07-30,Active,Secured,Branch,1350446.0,1774554.0,0.0,Medium
+398,69,9,Personal Loan,140000,10.48,43,3919,2023-11-22,Approved,2023-12-02,Active,Unsecured,Branch,50947.0,89053.0,0.0,Medium
+399,477,7,Personal Loan,536000,10.13,35,17751,2023-01-13,Approved,2023-01-20,Active,Unsecured,Branch,408273.0,127727.0,15.0,High
+400,381,8,Business Loan,1824000,9.33,65,35853,2024-03-29,Approved,2024-04-12,Active,Secured,DSA Partner,286824.0,1537176.0,0.0,High
+401,432,3,Gold Loan,279000,10.6,25,12486,2023-03-30,Approved,2023-04-05,Active,Secured,Branch,262206.0,16794.0,0.0,High
+402,44,10,Business Loan,976000,9.85,23,46739,2023-01-07,Approved,2023-01-13,Closed,Secured,Online,1074997.0,0.0,0.0,High
+403,318,10,Business Loan,2785000,8.89,29,107073,2023-07-24,Approved,2023-08-01,Active,Secured,DSA Partner,1820241.0,964759.0,0.0,Medium
+404,179,10,Personal Loan,133000,10.92,47,3490,2024-04-19,Approved,2024-05-03,NPA,Unsecured,Branch,6980.0,126020.0,332.0,High
+405,97,5,Personal Loan,731000,9.71,43,20196,2024-12-05,Approved,2024-12-07,Active,Unsecured,DSA Partner,0.0,731000.0,0.0,High
+406,146,10,Business Loan,1390000,8.5,73,24452,2024-08-02,Approved,2024-08-08,Active,Secured,DSA Partner,97808.0,1292192.0,16.0,Medium
+407,256,6,Vehicle Loan,997000,12.18,60,22268,2023-01-18,Rejected,,,Secured,Branch,,,,
+408,434,1,Home Loan,2847000,10.41,179,31384,2024-12-10,Approved,2024-12-14,Active,Secured,DSA Partner,0.0,2847000.0,0.0,High
+409,89,6,Home Loan,3017000,9.85,157,34256,2024-06-26,Pending,,,Secured,Branch,,,,
+410,209,4,Business Loan,1164000,8.28,35,37548,2023-04-07,Approved,2023-04-11,Active,Secured,DSA Partner,788508.0,375492.0,0.0,Medium
+411,342,5,Personal Loan,459000,12.23,56,10797,2024-12-05,Approved,2024-12-15,Active,Unsecured,Branch,0.0,459000.0,0.0,High
+412,111,5,Personal Loan,995000,9.6,43,27438,2024-02-26,Approved,2024-03-01,Active,Unsecured,DSA Partner,274380.0,720620.0,0.0,Medium
+413,449,9,Education Loan,1981000,10.74,103,29521,2024-06-28,Rejected,,,Unsecured,Online,,,,
+414,226,2,Personal Loan,970000,8.35,16,64272,2023-04-30,Approved,2023-05-02,Closed,Unsecured,Branch,1028352.0,0.0,0.0,Low
+415,425,6,Home Loan,3349000,8.79,176,33920,2024-09-03,Approved,2024-09-10,Active,Secured,DSA Partner,101760.0,3247240.0,0.0,Medium
+416,437,4,Home Loan,5777000,9.8,208,57830,2023-05-26,Approved,2023-06-01,Active,Secured,Branch,1098770.0,4678230.0,5.0,Medium
+417,94,2,Home Loan,6849000,9.02,219,63871,2024-05-10,Rejected,,,Secured,Branch,,,,
+418,158,2,Home Loan,3560000,12.69,204,42633,2024-06-09,Pending,,,Secured,Online,,,,
+419,217,5,Home Loan,5396000,11.99,158,68063,2024-11-14,Approved,2024-11-17,Active,Secured,Online,68063.0,5327937.0,0.0,High
+420,357,4,Home Loan,2710000,9.82,164,30079,2023-01-30,Approved,2023-02-14,Active,Secured,Branch,661738.0,2048262.0,9.0,High
+421,150,3,Gold Loan,203000,11.22,30,7791,2024-09-19,Approved,2024-09-30,Active,Secured,Branch,23373.0,179627.0,0.0,Medium
+422,124,4,Business Loan,3238000,8.25,48,79429,2023-06-25,Rejected,,,Secured,Online,,,,
+423,327,2,Agriculture Loan,513000,10.02,44,13979,2024-12-25,Approved,2025-01-07,Active,Secured,Branch,0.0,513000.0,0.0,Medium
+424,99,6,Agriculture Loan,576000,10.3,39,17441,2023-08-08,Approved,2023-08-16,Default,Secured,Online,191851.0,384149.0,38.0,High
+425,329,9,Home Loan,1962000,8.91,217,18228,2024-01-05,Rejected,,,Secured,Online,,,,
+426,458,1,Home Loan,2991000,10.5,183,32839,2023-04-29,Approved,2023-05-08,Active,Secured,DSA Partner,656780.0,2334220.0,0.0,Medium
+427,126,4,Vehicle Loan,1183000,8.99,42,32934,2024-03-14,Approved,2024-03-17,Active,Secured,Online,296406.0,886594.0,0.0,Medium
+428,1,3,Home Loan,2073000,10.13,206,21262,2024-05-18,Pending,,,Secured,Branch,,,,
+429,383,9,Education Loan,476000,10.08,46,12518,2023-05-03,Approved,2023-05-11,Active,Unsecured,DSA Partner,250360.0,225640.0,0.0,Low
+430,342,3,Home Loan,3043000,10.43,145,36997,2023-12-13,Approved,2023-12-28,Active,Secured,Branch,443964.0,2599036.0,0.0,High
+431,341,8,Personal Loan,956000,11.89,57,22032,2024-08-18,Approved,2024-09-01,Active,Unsecured,Branch,88128.0,867872.0,21.0,Medium
+432,487,10,Agriculture Loan,991000,10.94,43,27961,2024-06-07,Approved,2024-06-21,Active,Secured,Online,167766.0,823234.0,0.0,High
+433,199,3,Home Loan,2879000,11.48,214,31670,2023-02-24,Rejected,,,Secured,Online,,,,
+434,247,1,Agriculture Loan,316000,11.54,36,10426,2024-09-11,Rejected,,,Secured,Branch,,,,
+435,251,10,Education Loan,854000,10.61,45,23085,2024-11-07,Rejected,,,Unsecured,Online,,,,
+436,289,8,Home Loan,4743000,10.39,204,49613,2024-05-24,Approved,2024-05-30,Active,Secured,Online,347291.0,4395709.0,26.0,High
+437,183,1,Agriculture Loan,787000,10.59,19,45172,2024-01-28,Approved,2024-02-12,Active,Secured,Branch,451720.0,335280.0,0.0,High
+438,388,5,Gold Loan,410000,10.73,11,39302,2024-05-18,Approved,2024-05-24,Active,Secured,Online,275114.0,134886.0,0.0,High
+439,18,8,Education Loan,2165000,11.57,105,32879,2024-08-08,Approved,2024-08-18,Active,Unsecured,Branch,131516.0,2033484.0,0.0,High
+440,172,10,Agriculture Loan,443000,8.99,51,10483,2024-11-23,Approved,2024-11-29,Active,Secured,Branch,10483.0,432517.0,0.0,High
+441,24,6,Personal Loan,871000,12.02,59,19623,2024-08-20,Approved,2024-09-01,Active,Unsecured,DSA Partner,78492.0,792508.0,0.0,High
+442,443,7,Personal Loan,527000,11.67,54,12591,2023-09-08,Approved,2023-09-20,Active,Unsecured,Branch,188865.0,338135.0,3.0,High
+443,446,5,Home Loan,2709000,11.05,141,34388,2023-01-21,Approved,2023-01-23,Active,Secured,Online,790924.0,1918076.0,0.0,High
+444,297,7,Personal Loan,386000,11.56,56,8950,2024-04-25,Approved,2024-05-02,Active,Unsecured,Branch,71600.0,314400.0,0.0,High
+445,359,8,Home Loan,1516000,9.78,206,15213,2023-07-30,Approved,2023-08-09,Active,Secured,Online,258621.0,1257379.0,0.0,High
+446,442,6,Agriculture Loan,919000,9.54,24,42212,2024-05-23,Approved,2024-06-06,Active,Secured,Branch,253272.0,665728.0,0.0,High
+447,215,1,Personal Loan,598000,10.88,48,15420,2024-02-16,Rejected,,,Unsecured,Online,,,,
+448,213,2,Business Loan,3009000,10.06,24,138933,2024-08-29,Approved,2024-09-01,Active,Secured,Branch,555732.0,2453268.0,0.0,High
+449,161,2,Education Loan,1951000,11.78,74,37214,2024-05-31,Rejected,,,Unsecured,Branch,,,,
+450,458,9,Personal Loan,657000,11.35,38,20663,2024-02-16,Approved,2024-02-26,Active,Unsecured,DSA Partner,206630.0,450370.0,0.0,Medium
+451,21,9,Gold Loan,390000,10.29,24,18048,2024-05-26,Approved,2024-06-10,Active,Secured,Online,108288.0,281712.0,0.0,High
+452,78,10,Gold Loan,497000,10.12,35,16457,2024-03-20,Rejected,,,Secured,Online,,,,
+453,256,1,Vehicle Loan,1350000,12.05,47,36174,2024-04-18,Approved,2024-04-22,Active,Secured,Branch,289392.0,1060608.0,0.0,High
+454,57,6,Gold Loan,195000,10.19,35,6463,2023-03-07,Approved,2023-03-22,Active,Secured,Branch,135723.0,59277.0,0.0,High
+455,426,10,Personal Loan,106000,10.2,27,4410,2023-04-27,Approved,2023-04-29,Active,Unsecured,Online,88200.0,17800.0,0.0,Medium
+456,150,7,Vehicle Loan,200000,10.63,81,3470,2023-02-07,Approved,2023-02-13,Active,Secured,Branch,76340.0,123660.0,0.0,Medium
+457,354,9,Home Loan,2538000,10.06,229,24967,2023-02-13,Rejected,,,Secured,Online,,,,
+458,442,1,Home Loan,6900000,9.32,234,64071,2023-03-27,Approved,2023-04-02,Active,Secured,DSA Partner,1345491.0,5554509.0,29.0,High
+459,402,2,Personal Loan,305000,11.14,58,6824,2023-05-24,Approved,2023-06-04,Active,Unsecured,Online,129656.0,175344.0,0.0,High
+460,384,10,Agriculture Loan,623000,10.83,45,16907,2023-09-15,Approved,2023-09-18,Active,Secured,Branch,253605.0,369395.0,0.0,High
+461,142,10,Business Loan,2844000,12.46,42,83894,2024-03-09,Approved,2024-03-12,Default,Secured,Branch,503364.0,2340636.0,59.0,High
+462,308,10,Home Loan,2440000,11.72,188,28398,2024-01-19,Rejected,,,Secured,Branch,,,,
+463,193,9,Vehicle Loan,884000,9.29,67,16960,2023-09-10,Rejected,,,Secured,DSA Partner,,,,
+464,310,3,Personal Loan,80000,12.66,57,1874,2024-01-12,Rejected,,,Unsecured,Branch,,,,
+465,335,10,Home Loan,5005000,8.43,214,45283,2024-11-09,Pending,,,Secured,Branch,,,,
+466,230,4,Personal Loan,260000,12.06,36,8643,2023-11-13,Approved,2023-11-26,Active,Unsecured,Online,112359.0,147641.0,0.0,Medium
+467,424,4,Gold Loan,104000,10.68,18,6278,2023-01-09,Rejected,,,Secured,Branch,,,,
+468,314,5,Personal Loan,262000,11.68,60,5785,2023-08-30,Approved,2023-09-14,Active,Unsecured,Branch,86775.0,175225.0,0.0,High
+469,306,7,Business Loan,1592000,7.92,47,39507,2023-03-24,Rejected,,,Secured,DSA Partner,,,,
+470,375,8,Business Loan,4591000,7.0,54,99356,2024-03-08,Rejected,,,Secured,DSA Partner,,,,
+471,239,3,Business Loan,4099000,9.4,76,71777,2023-03-09,Approved,2023-03-20,Active,Secured,Online,1507317.0,2591683.0,0.0,High
+472,265,1,Business Loan,4411000,10.84,35,147563,2024-10-07,Approved,2024-10-19,Active,Secured,Branch,295126.0,4115874.0,0.0,High
+473,325,10,Home Loan,7817000,8.24,140,87086,2023-09-13,Approved,2023-09-27,Active,Secured,Online,1306290.0,6510710.0,0.0,Medium
+474,65,7,Business Loan,1953000,9.72,52,46170,2024-04-07,Approved,2024-04-20,Active,Secured,DSA Partner,369360.0,1583640.0,0.0,High
+475,424,5,Home Loan,3183000,8.61,173,32179,2024-01-12,Approved,2024-01-20,Active,Secured,Branch,353969.0,2829031.0,0.0,Medium
+476,417,1,Agriculture Loan,301000,10.23,53,7082,2024-09-18,Approved,2024-09-21,Active,Secured,DSA Partner,21246.0,279754.0,0.0,Medium
+477,334,1,Personal Loan,826000,10.33,39,25023,2024-09-06,Approved,2024-09-09,Active,Unsecured,Branch,75069.0,750931.0,6.0,High
+478,497,9,Vehicle Loan,1495000,11.1,82,26092,2024-04-09,Rejected,,,Secured,Online,,,,
+479,285,4,Business Loan,2702000,10.53,36,87859,2023-09-30,Approved,2023-10-09,Active,Secured,Online,1230026.0,1471974.0,14.0,Medium
+480,185,5,Business Loan,2476000,8.04,36,77634,2024-03-04,Approved,2024-03-18,Active,Secured,Branch,698706.0,1777294.0,10.0,Medium
+481,442,8,Gold Loan,446000,10.23,17,28293,2024-08-19,Pending,,,Secured,Online,,,,
+482,290,1,Vehicle Loan,828000,9.24,79,14029,2023-11-28,Rejected,,,Secured,Branch,,,,
+483,6,4,Business Loan,891000,11.83,66,18428,2024-09-03,Approved,2024-09-06,Active,Secured,Branch,55284.0,835716.0,0.0,High
+484,33,6,Agriculture Loan,992000,9.49,54,22642,2024-09-04,Pending,,,Secured,DSA Partner,,,,
+485,263,1,Personal Loan,243000,11.13,51,6001,2024-01-26,Approved,2024-02-03,Active,Unsecured,Online,66011.0,176989.0,5.0,Medium
+486,53,10,Home Loan,5924000,8.86,141,67753,2024-05-30,Approved,2024-06-06,Active,Secured,Online,406518.0,5517482.0,0.0,High
+487,362,7,Home Loan,5068000,8.51,134,58719,2023-11-17,Approved,2023-11-21,Active,Secured,Branch,763347.0,4304653.0,0.0,Medium
+488,470,7,Personal Loan,856000,10.42,28,34570,2024-09-19,Rejected,,,Unsecured,DSA Partner,,,,
+489,403,9,Personal Loan,340000,13.26,22,17493,2023-11-20,Rejected,,,Unsecured,Online,,,,
+490,349,3,Vehicle Loan,1082000,9.31,83,17729,2024-11-04,Approved,2024-11-13,Active,Secured,Branch,17729.0,1064271.0,0.0,Medium
+491,434,8,Personal Loan,582000,11.95,57,13430,2024-04-23,Approved,2024-05-02,Active,Unsecured,Online,107440.0,474560.0,12.0,High
+492,282,8,Vehicle Loan,1083000,7.94,78,17819,2023-06-01,Approved,2023-06-04,Active,Secured,Branch,338561.0,744439.0,0.0,Medium
+493,350,9,Gold Loan,153000,8.93,24,6984,2024-11-10,Approved,2024-11-21,Active,Secured,Online,6984.0,146016.0,0.0,High
+494,308,7,Agriculture Loan,363000,10.36,27,15129,2024-05-25,Rejected,,,Secured,DSA Partner,,,,
+495,63,1,Personal Loan,863000,11.23,55,20145,2023-05-05,Approved,2023-05-16,Active,Unsecured,Branch,382755.0,480245.0,0.0,Medium
+496,412,2,Vehicle Loan,1402000,9.02,69,26116,2024-11-06,Approved,2024-11-18,Active,Secured,Branch,26116.0,1375884.0,0.0,Low
+497,188,1,Education Loan,2151000,11.34,93,34864,2023-11-29,Rejected,,,Unsecured,DSA Partner,,,,
+498,93,10,Home Loan,4005000,10.22,230,39763,2023-02-19,Rejected,,,Secured,Branch,,,,
+499,157,1,Business Loan,2911000,9.57,82,48500,2024-09-08,Approved,2024-09-16,Active,Secured,DSA Partner,145500.0,2765500.0,8.0,Medium
+500,91,2,Home Loan,3013000,9.34,146,34609,2023-06-16,Approved,2023-06-24,Active,Secured,Branch,622962.0,2390038.0,25.0,Medium
+501,464,5,Vehicle Loan,780000,11.49,51,19402,2023-11-14,Rejected,,,Secured,Online,,,,
+502,177,6,Education Loan,363000,12.95,83,6642,2024-06-08,Approved,2024-06-17,Active,Unsecured,Online,39852.0,323148.0,0.0,High
+503,375,2,Business Loan,2286000,8.44,59,47473,2024-09-20,Approved,2024-10-02,Active,Secured,DSA Partner,142419.0,2143581.0,0.0,Medium
+504,161,4,Education Loan,841000,12.23,55,20050,2024-05-22,Approved,2024-06-03,Active,Unsecured,Branch,140350.0,700650.0,0.0,High
+505,425,8,Personal Loan,428000,9.36,20,23195,2024-12-01,Rejected,,,Unsecured,DSA Partner,,,,
+506,386,9,Vehicle Loan,928000,8.27,60,18936,2023-02-18,Approved,2023-02-20,Active,Secured,Branch,416592.0,511408.0,0.0,Medium
+507,294,10,Business Loan,4972000,9.36,57,108385,2023-09-18,Approved,2023-10-02,Active,Secured,Online,1625775.0,3346225.0,0.0,High
+508,167,3,Gold Loan,301000,8.25,7,44190,2023-03-27,Approved,2023-04-09,Closed,Secured,Online,309330.0,0.0,0.0,High
+509,476,8,Business Loan,2030000,8.56,69,37354,2024-09-30,Approved,2024-10-07,Active,Secured,Branch,74708.0,1955292.0,0.0,Low
+510,91,2,Business Loan,2469000,9.77,45,65750,2024-11-20,Approved,2024-11-30,Default,Secured,Branch,0.0,2469000.0,31.0,High
+511,314,8,Vehicle Loan,1306000,10.33,49,32781,2024-11-04,Rejected,,,Secured,Online,,,,
+512,162,8,Personal Loan,527000,12.78,51,13446,2024-01-05,Rejected,,,Unsecured,DSA Partner,,,,
+513,20,7,Business Loan,1720000,8.21,23,81075,2023-05-09,Approved,2023-05-14,Active,Secured,Branch,1540425.0,179575.0,0.0,Medium
+514,74,1,Home Loan,4962000,10.83,203,53401,2023-05-29,Pending,,,Secured,Branch,,,,
+515,392,9,Home Loan,2322000,10.94,158,27794,2024-04-19,Approved,2024-04-27,NPA,Secured,Online,55588.0,2266412.0,169.0,High
+516,340,8,Agriculture Loan,475000,11.25,42,13734,2023-01-21,Rejected,,,Secured,Online,,,,
+517,294,4,Personal Loan,436000,11.22,37,13993,2023-02-22,Approved,2023-02-25,Active,Unsecured,Branch,307846.0,128154.0,0.0,High
+518,384,8,Business Loan,598000,10.75,82,10327,2023-10-25,Approved,2023-11-02,Active,Secured,DSA Partner,144578.0,453422.0,0.0,High
+519,62,8,Personal Loan,529000,11.97,15,38146,2024-06-24,Approved,2024-07-05,Active,Unsecured,Online,190730.0,338270.0,0.0,High
+520,406,8,Home Loan,4476000,9.82,199,45644,2024-10-23,Approved,2024-11-05,Active,Secured,Branch,45644.0,4430356.0,0.0,High
+521,69,6,Vehicle Loan,215000,8.95,56,4710,2023-08-13,Approved,2023-08-25,Active,Secured,Online,75360.0,139640.0,20.0,Medium
+522,6,8,Home Loan,3478000,13.24,157,46716,2024-12-29,Approved,2025-01-06,Active,Secured,Branch,0.0,3478000.0,0.0,High
+523,194,8,Business Loan,4357000,9.83,32,155334,2024-09-28,Approved,2024-10-11,Active,Secured,Branch,310668.0,4046332.0,0.0,High
+524,9,3,Education Loan,303000,10.98,48,7828,2024-03-01,Rejected,,,Unsecured,Online,,,,
+525,337,4,Home Loan,5908000,10.05,126,76079,2023-01-19,Approved,2023-01-25,Active,Secured,DSA Partner,1749817.0,4158183.0,0.0,High
+526,408,9,Home Loan,3516000,9.76,128,44306,2023-12-12,Approved,2023-12-23,Active,Secured,Branch,531672.0,2984328.0,0.0,High
+527,170,6,Business Loan,2659000,8.93,17,167094,2024-07-24,Approved,2024-07-28,Active,Secured,Online,835470.0,1823530.0,0.0,High
+528,302,1,Agriculture Loan,866000,10.39,40,25707,2024-04-13,Rejected,,,Secured,Online,,,,
+529,339,2,Business Loan,4690000,11.78,25,212475,2024-07-29,Approved,2024-08-01,Default,Secured,DSA Partner,212475.0,4477525.0,44.0,High
+530,488,3,Business Loan,2102000,11.29,68,41987,2024-06-02,Approved,2024-06-17,Active,Secured,DSA Partner,251922.0,1850078.0,0.0,High
+531,447,2,Gold Loan,250000,8.64,20,13466,2024-03-01,Rejected,,,Secured,Branch,,,,
+532,135,8,Personal Loan,208000,12.0,44,5866,2023-06-25,Approved,2023-07-02,Active,Unsecured,Online,105588.0,102412.0,0.0,High
+533,467,3,Business Loan,1533000,10.48,79,26944,2024-03-07,Rejected,,,Secured,Branch,,,,
+534,104,7,Personal Loan,307000,11.57,38,9687,2024-04-14,Rejected,,,Unsecured,Online,,,,
+535,217,6,Agriculture Loan,138000,10.27,40,4088,2023-05-30,Rejected,,,Secured,Online,,,,
+536,418,9,Agriculture Loan,894000,8.87,17,56155,2023-12-13,Approved,2023-12-27,Active,Secured,Branch,673860.0,220140.0,0.0,Medium
+537,95,3,Gold Loan,117000,8.22,7,17175,2024-10-08,Rejected,,,Secured,Online,,,,
+538,460,9,Agriculture Loan,747000,9.07,38,22689,2024-02-16,Rejected,,,Secured,Online,,,,
+539,198,5,Business Loan,4394000,10.18,52,104855,2023-12-19,Approved,2023-12-25,Active,Secured,Online,1258260.0,3135740.0,20.0,High
+540,422,8,Education Loan,583000,9.42,105,8172,2024-10-01,Approved,2024-10-13,Active,Unsecured,Online,16344.0,566656.0,12.0,Medium
+541,361,7,Business Loan,3273000,10.69,50,81403,2023-03-28,Approved,2023-04-04,Active,Secured,Branch,1709463.0,1563537.0,0.0,High
+542,74,9,Personal Loan,763000,10.95,17,48657,2024-06-07,Approved,2024-06-17,Active,Unsecured,Branch,291942.0,471058.0,0.0,High
+543,368,9,Education Loan,1530000,9.47,66,29829,2023-11-08,Approved,2023-11-18,Active,Unsecured,Branch,387777.0,1142223.0,0.0,Low
+544,131,9,Personal Loan,898000,9.73,15,63823,2024-10-28,Rejected,,,Unsecured,Branch,,,,
+545,387,10,Business Loan,1661000,10.98,70,32238,2023-12-14,Rejected,,,Secured,DSA Partner,,,,
+546,184,10,Vehicle Loan,716000,8.65,81,11700,2024-10-04,Approved,2024-10-19,Active,Secured,Online,23400.0,692600.0,0.0,Medium
+547,274,10,Business Loan,2445000,10.04,60,51997,2024-06-16,Approved,2024-06-19,Active,Secured,Online,311982.0,2133018.0,0.0,Medium
+548,340,8,Home Loan,6189000,11.25,211,67436,2024-03-11,Rejected,,,Secured,Branch,,,,
+549,329,1,Vehicle Loan,1137000,10.74,32,41019,2024-05-02,Approved,2024-05-05,Active,Secured,Online,328152.0,808848.0,0.0,High
+550,109,7,Gold Loan,346000,9.05,24,15814,2024-05-25,Approved,2024-06-03,Active,Secured,Branch,110698.0,235302.0,0.0,High
+551,348,3,Home Loan,4550000,10.04,136,56149,2024-05-11,Rejected,,,Secured,Branch,,,,
+552,371,9,Gold Loan,351000,10.15,9,40667,2024-12-12,Approved,2024-12-21,NPA,Secured,Branch,0.0,351000.0,377.0,High
+553,230,2,Education Loan,2451000,10.98,88,40675,2023-04-23,Approved,2023-05-04,Active,Unsecured,Branch,813500.0,1637500.0,0.0,Medium
+554,115,6,Personal Loan,970000,10.46,43,27146,2023-01-29,Pending,,,Unsecured,Branch,,,,
+555,332,10,Vehicle Loan,1063000,10.86,83,18269,2023-11-09,Rejected,,,Secured,Branch,,,,
+556,458,8,Home Loan,4557000,9.41,190,46210,2023-12-24,Approved,2023-12-26,Active,Secured,Online,554520.0,4002480.0,0.0,Medium
+557,130,6,Business Loan,2788000,8.39,72,49415,2024-09-12,Approved,2024-09-16,Active,Secured,Online,148245.0,2639755.0,0.0,Medium
+558,445,3,Gold Loan,265000,10.04,16,17764,2023-04-02,Pending,,,Secured,Online,,,,
+559,13,7,Personal Loan,79000,12.7,37,2591,2023-12-14,Approved,2023-12-26,Active,Unsecured,Branch,31092.0,47908.0,0.0,High
+560,195,3,Business Loan,3887000,10.45,51,94715,2024-07-28,Approved,2024-08-09,Active,Secured,Online,378860.0,3508140.0,7.0,High
+561,180,1,Agriculture Loan,562000,10.96,45,15286,2023-07-13,Rejected,,,Secured,Online,,,,
+562,70,1,Home Loan,6363000,9.04,239,57499,2024-06-28,Approved,2024-06-30,Active,Secured,Online,344994.0,6018006.0,0.0,High
+563,11,10,Vehicle Loan,797000,8.45,75,13715,2024-06-30,Approved,2024-07-08,Active,Secured,Branch,68575.0,728425.0,16.0,Medium
+564,130,7,Home Loan,7136000,9.27,123,90087,2024-06-24,Approved,2024-06-30,Active,Secured,Branch,540522.0,6595478.0,0.0,Medium
+565,53,3,Personal Loan,544000,11.64,17,34865,2023-06-07,Approved,2023-06-15,Closed,Unsecured,Branch,592705.0,0.0,0.0,High
+566,407,6,Home Loan,7621000,11.63,211,84962,2023-03-01,Approved,2023-03-04,Active,Secured,Branch,1869164.0,5751836.0,14.0,High
+567,261,2,Home Loan,5188000,8.86,150,57319,2024-09-03,Approved,2024-09-12,Active,Secured,Branch,171957.0,5016043.0,0.0,Medium
+568,8,1,Personal Loan,340000,9.85,47,8748,2024-02-21,Approved,2024-02-23,Active,Unsecured,Branch,87480.0,252520.0,8.0,Medium
+569,61,9,Agriculture Loan,744000,10.76,55,17195,2023-04-14,Approved,2023-04-24,Active,Secured,Branch,343900.0,400100.0,0.0,High
+570,194,2,Gold Loan,443000,10.37,22,22197,2023-07-28,Rejected,,,Secured,Branch,,,,
+571,457,9,Agriculture Loan,689000,9.94,27,28583,2024-07-04,Rejected,,,Secured,DSA Partner,,,,
+572,314,9,Vehicle Loan,1070000,10.88,24,49810,2024-04-20,Rejected,,,Secured,Online,,,,
+573,252,3,Home Loan,6092000,10.46,239,60733,2024-05-08,Approved,2024-05-14,Active,Secured,DSA Partner,425131.0,5666869.0,13.0,High
+574,275,4,Education Loan,2341000,13.6,101,39038,2023-10-16,Approved,2023-10-29,Active,Unsecured,Branch,546532.0,1794468.0,0.0,High
+575,435,2,Gold Loan,225000,10.23,29,8790,2024-07-23,Rejected,,,Secured,DSA Partner,,,,
+576,341,4,Education Loan,2238000,9.34,76,39121,2024-11-29,Rejected,,,Unsecured,Online,,,,
+577,284,8,Personal Loan,599000,10.52,54,13972,2023-11-26,Approved,2023-12-05,Active,Unsecured,Online,181636.0,417364.0,0.0,Medium
+578,363,1,Education Loan,2468000,12.15,36,82149,2023-01-10,Pending,,,Unsecured,Branch,,,,
+579,113,8,Business Loan,2204000,11.29,80,39329,2023-03-25,Rejected,,,Secured,Online,,,,
+580,423,2,Vehicle Loan,1160000,10.49,81,20044,2024-11-18,Approved,2024-11-21,Active,Secured,Online,20044.0,1139956.0,0.0,High
+581,48,7,Home Loan,2867000,10.0,218,28571,2024-12-14,Rejected,,,Secured,Branch,,,,
+582,202,6,Agriculture Loan,856000,8.55,40,24669,2023-01-10,Approved,2023-01-12,Active,Secured,Branch,567387.0,288613.0,22.0,Medium
+583,212,2,Business Loan,1379000,8.88,50,33096,2023-08-15,Approved,2023-08-24,Active,Secured,DSA Partner,529536.0,849464.0,0.0,High
+584,243,10,Home Loan,2683000,10.48,145,32698,2024-10-15,Approved,2024-10-30,Active,Secured,Online,65396.0,2617604.0,0.0,High
+585,226,10,Business Loan,3791000,7.0,84,57216,2023-06-29,Approved,2023-07-03,Active,Secured,Online,1029888.0,2761112.0,0.0,Low
+586,47,4,Gold Loan,435000,8.41,29,16628,2023-10-08,Approved,2023-10-20,Active,Secured,Online,232792.0,202208.0,0.0,Medium
+587,347,9,Gold Loan,211000,9.55,6,36152,2024-03-13,Rejected,,,Secured,DSA Partner,,,,
+588,392,1,Gold Loan,481000,10.76,16,32404,2024-03-18,Rejected,,,Secured,Branch,,,,
+589,241,2,Business Loan,4574000,10.79,71,87439,2024-05-22,Approved,2024-06-05,NPA,Secured,Branch,174878.0,4399122.0,115.0,High
+590,431,7,Vehicle Loan,760000,9.05,44,20361,2023-01-06,Approved,2023-01-13,Active,Secured,DSA Partner,468303.0,291697.0,0.0,High
+591,182,4,Agriculture Loan,836000,10.22,39,25282,2023-03-18,Rejected,,,Secured,Branch,,,,
+592,211,6,Personal Loan,139000,12.53,52,3477,2024-10-02,Approved,2024-10-11,Active,Unsecured,Online,6954.0,132046.0,0.0,High
+593,303,6,Gold Loan,145000,9.6,13,11788,2023-04-21,Approved,2023-04-28,Closed,Secured,DSA Partner,153244.0,0.0,0.0,High
+594,472,9,Business Loan,970000,9.48,21,50309,2024-09-06,Approved,2024-09-20,Active,Secured,Branch,150927.0,819073.0,0.0,Medium
+595,70,1,Gold Loan,149000,8.06,18,8815,2023-11-17,Rejected,,,Secured,Online,,,,
+596,444,3,Home Loan,6637000,8.57,222,59697,2024-03-28,Approved,2024-04-08,Active,Secured,Branch,477576.0,6159424.0,0.0,High
+597,396,1,Personal Loan,540000,11.55,36,17819,2024-02-16,Approved,2024-03-01,Active,Unsecured,Online,178190.0,361810.0,0.0,Medium
+598,99,1,Vehicle Loan,608000,9.23,53,14011,2024-03-14,Rejected,,,Secured,Online,,,,
+599,69,6,Education Loan,1416000,10.56,39,43051,2024-04-09,Approved,2024-04-20,Active,Unsecured,Online,344408.0,1071592.0,0.0,Medium
+600,482,10,Business Loan,4601000,8.26,36,144731,2024-08-09,Approved,2024-08-19,Active,Secured,Online,578924.0,4022076.0,0.0,Medium
+601,388,3,Personal Loan,302000,12.45,14,23287,2023-03-03,Approved,2023-03-14,Closed,Unsecured,DSA Partner,326018.0,0.0,0.0,High
+602,449,6,Personal Loan,225000,11.09,46,6026,2023-05-30,Approved,2023-06-05,Active,Unsecured,Branch,114494.0,110506.0,0.0,High
+603,462,10,Education Loan,744000,12.05,54,17916,2023-02-28,Approved,2023-03-15,Active,Unsecured,Branch,376236.0,367764.0,0.0,High
+604,118,4,Education Loan,586000,12.0,61,12879,2023-03-12,Approved,2023-03-24,Active,Unsecured,Online,270459.0,315541.0,23.0,High
+605,282,6,Gold Loan,77000,8.88,24,3513,2023-12-10,Approved,2023-12-18,Active,Secured,Online,42156.0,34844.0,0.0,Medium
+606,366,1,Vehicle Loan,1167000,8.98,82,19093,2023-01-04,Approved,2023-01-17,Active,Secured,Online,439139.0,727861.0,0.0,High
+607,89,6,Business Loan,2825000,10.22,60,60329,2023-07-30,Approved,2023-08-14,Active,Secured,Branch,965264.0,1859736.0,0.0,High
+608,140,9,Home Loan,7843000,8.67,157,83695,2024-03-26,Approved,2024-04-06,Active,Secured,Branch,669560.0,7173440.0,0.0,Medium
+609,205,4,Personal Loan,565000,11.36,26,24616,2023-09-26,Pending,,,Unsecured,Branch,,,,
+610,26,9,Personal Loan,174000,11.05,24,8113,2023-01-23,Approved,2023-01-29,Active,Unsecured,Branch,186599.0,0.0,0.0,High
+611,20,2,Personal Loan,949000,10.97,25,42635,2023-11-09,Approved,2023-11-16,Active,Unsecured,Online,554255.0,394745.0,0.0,Medium
+612,195,10,Gold Loan,384000,10.2,34,13052,2024-12-29,Approved,2025-01-02,Active,Secured,Branch,0.0,384000.0,0.0,High
+613,31,7,Business Loan,781000,9.09,52,18227,2024-09-05,Approved,2024-09-17,Active,Secured,Online,54681.0,726319.0,0.0,Low
+614,338,9,Personal Loan,161000,10.97,21,8460,2023-12-02,Approved,2023-12-14,Active,Unsecured,Online,101520.0,59480.0,0.0,Medium
+615,131,10,Gold Loan,68000,8.38,12,5927,2023-03-25,Pending,,,Secured,Online,,,,
+616,98,10,Home Loan,1770000,9.0,185,17723,2024-02-02,Approved,2024-02-14,Active,Secured,Online,177230.0,1592770.0,0.0,Medium
+617,266,6,Business Loan,4523000,9.11,79,76338,2024-12-12,Approved,2024-12-21,Active,Secured,DSA Partner,0.0,4523000.0,0.0,High
+618,165,10,Education Loan,1631000,11.82,62,35277,2023-08-13,Rejected,,,Unsecured,Online,,,,
+619,99,4,Personal Loan,475000,12.67,31,18046,2024-03-11,Rejected,,,Unsecured,Online,,,,
+620,500,6,Personal Loan,862000,12.67,17,55659,2023-05-18,Rejected,,,Unsecured,Branch,,,,
+621,172,9,Personal Loan,728000,12.15,49,18919,2023-02-12,Approved,2023-02-23,Active,Unsecured,Branch,416218.0,311782.0,0.0,High
+622,367,8,Personal Loan,429000,11.33,36,14112,2023-01-26,Approved,2023-01-31,Active,Unsecured,Branch,324576.0,104424.0,0.0,High
+623,372,9,Vehicle Loan,1442000,9.3,65,28323,2023-03-22,Rejected,,,Secured,DSA Partner,,,,
+624,79,2,Home Loan,6522000,9.33,166,70084,2023-02-09,Approved,2023-02-16,Active,Secured,Online,1541848.0,4980152.0,0.0,Medium
+625,153,5,Home Loan,2991000,9.84,197,30662,2023-05-22,Rejected,,,Secured,Online,,,,
+626,284,9,Gold Loan,486000,11.7,6,83786,2023-11-03,Approved,2023-11-10,Closed,Secured,Branch,502716.0,0.0,0.0,Medium
+627,116,7,Gold Loan,66000,9.81,30,2489,2024-11-02,Approved,2024-11-14,Active,Secured,DSA Partner,2489.0,63511.0,25.0,Medium
+628,104,4,Personal Loan,815000,10.8,59,17864,2023-08-03,Approved,2023-08-13,Active,Unsecured,Online,285824.0,529176.0,0.0,High
+629,401,8,Personal Loan,716000,11.27,17,45766,2023-11-17,Rejected,,,Unsecured,Branch,,,,
+630,297,7,Home Loan,6907000,8.71,177,69438,2024-07-25,Approved,2024-07-29,Active,Secured,Online,347190.0,6559810.0,0.0,High
+631,21,8,Business Loan,1903000,9.58,57,41687,2023-12-14,Approved,2023-12-22,Active,Secured,Online,500244.0,1402756.0,0.0,High
+632,213,5,Personal Loan,691000,12.68,13,57168,2024-08-04,Rejected,,,Unsecured,DSA Partner,,,,
+633,428,3,Agriculture Loan,213000,8.11,33,7222,2024-08-04,Approved,2024-08-15,Active,Secured,DSA Partner,28888.0,184112.0,19.0,Medium
+634,86,4,Agriculture Loan,855000,9.98,16,57293,2024-07-01,Approved,2024-07-10,Default,Secured,Online,114586.0,740414.0,59.0,High
+635,303,5,Home Loan,7201000,11.16,133,94582,2024-11-22,Approved,2024-11-24,Active,Secured,Branch,94582.0,7106418.0,0.0,High
+636,279,2,Gold Loan,480000,9.31,18,28675,2023-10-18,Approved,2023-10-24,Active,Secured,Branch,401450.0,78550.0,0.0,High
+637,229,1,Home Loan,3890000,8.78,230,35007,2024-02-25,Approved,2024-02-28,Active,Secured,Branch,350070.0,3539930.0,0.0,Medium
+638,412,4,Home Loan,4650000,7.35,146,48275,2023-11-14,Approved,2023-11-27,Active,Secured,DSA Partner,627575.0,4022425.0,0.0,Low
+639,365,10,Home Loan,2662000,10.05,211,26928,2024-12-02,Approved,2024-12-07,NPA,Secured,DSA Partner,0.0,2662000.0,123.0,High
+640,279,10,Business Loan,1434000,9.57,79,24536,2023-12-03,Rejected,,,Secured,DSA Partner,,,,
+641,225,8,Vehicle Loan,520000,8.54,26,21978,2023-04-04,Approved,2023-04-13,Active,Secured,Branch,439560.0,80440.0,0.0,Medium
+642,311,10,Gold Loan,449000,9.9,33,15597,2023-06-29,Approved,2023-07-03,Active,Secured,Branch,280746.0,168254.0,0.0,Medium
+643,421,3,Business Loan,4096000,10.11,24,189217,2024-02-07,Rejected,,,Secured,Branch,,,,
+644,439,3,Personal Loan,216000,12.85,52,5438,2024-07-04,Approved,2024-07-07,Active,Unsecured,DSA Partner,27190.0,188810.0,24.0,High
+645,162,7,Agriculture Loan,720000,10.23,47,18656,2023-05-05,Rejected,,,Secured,Branch,,,,
+646,237,2,Vehicle Loan,1251000,7.78,73,21565,2023-11-30,Approved,2023-12-04,Active,Secured,Branch,280345.0,970655.0,0.0,High
+647,26,8,Personal Loan,131000,11.14,59,2893,2024-02-13,Rejected,,,Unsecured,Branch,,,,
+648,212,1,Personal Loan,917000,11.07,57,20758,2023-05-20,Approved,2023-06-02,Active,Unsecured,Online,394402.0,522598.0,0.0,High
+649,259,4,Business Loan,3879000,9.61,68,74201,2023-05-24,Approved,2023-05-30,Active,Secured,Online,1409819.0,2469181.0,0.0,Medium
+650,392,3,Personal Loan,172000,12.64,46,4737,2024-02-05,Approved,2024-02-17,Active,Unsecured,Branch,47370.0,124630.0,0.0,High
+651,393,3,Home Loan,5099000,10.13,124,66489,2024-11-22,Approved,2024-12-01,Active,Secured,Online,66489.0,5032511.0,0.0,Medium
+652,462,2,Personal Loan,338000,11.54,31,12661,2024-03-30,Approved,2024-04-01,Default,Unsecured,DSA Partner,50644.0,287356.0,43.0,High
+653,334,6,Gold Loan,158000,10.74,12,13945,2023-04-04,Approved,2023-04-06,Closed,Secured,Branch,167340.0,0.0,0.0,High
+654,325,4,Business Loan,4201000,8.22,20,225484,2023-08-14,Rejected,,,Secured,Branch,,,,
+655,47,3,Business Loan,2761000,7.63,17,171862,2024-03-01,Approved,2024-03-16,Active,Secured,Online,1546758.0,1214242.0,0.0,Medium
+656,138,9,Personal Loan,255000,9.79,39,7660,2023-05-04,Approved,2023-05-07,Active,Unsecured,Online,153200.0,101800.0,0.0,Medium
+657,131,1,Personal Loan,881000,11.56,41,26111,2023-08-14,Approved,2023-08-29,Active,Unsecured,Branch,417776.0,463224.0,0.0,Medium
+658,61,4,Personal Loan,180000,14.37,50,4805,2024-05-26,Rejected,,,Unsecured,Branch,,,,
+659,333,9,Business Loan,3881000,9.22,84,62875,2023-06-25,Approved,2023-06-28,Active,Secured,Online,1131750.0,2749250.0,0.0,Medium
+660,217,3,Personal Loan,697000,11.61,52,17120,2024-12-05,Approved,2024-12-20,Active,Unsecured,Online,0.0,697000.0,0.0,High
+661,171,10,Vehicle Loan,1190000,10.37,56,26894,2024-10-17,Rejected,,,Secured,Online,,,,
+662,436,1,Personal Loan,841000,11.34,51,20858,2023-05-08,Approved,2023-05-21,Active,Unsecured,Branch,396302.0,444698.0,0.0,Medium
+663,214,6,Vehicle Loan,981000,10.39,36,31834,2023-06-05,Approved,2023-06-17,Default,Secured,DSA Partner,382008.0,598992.0,69.0,High
+664,56,8,Business Loan,2309000,7.95,54,51002,2023-05-18,Approved,2023-05-30,Active,Secured,DSA Partner,969038.0,1339962.0,0.0,Low
+665,247,5,Business Loan,4648000,12.07,41,138904,2023-12-06,Approved,2023-12-11,Active,Secured,DSA Partner,1666848.0,2981152.0,30.0,High
+666,239,4,Education Loan,1510000,11.18,84,25998,2024-06-17,Approved,2024-06-26,Active,Unsecured,Branch,155988.0,1354012.0,3.0,High
+667,41,4,Home Loan,4322000,12.28,138,58608,2023-07-29,Approved,2023-08-02,Active,Secured,Branch,996336.0,3325664.0,0.0,High
+668,405,9,Home Loan,5453000,11.27,212,59399,2024-04-23,Approved,2024-05-06,Default,Secured,Branch,178197.0,5274803.0,69.0,High
+669,471,5,Education Loan,2484000,8.25,117,30971,2023-07-26,Approved,2023-08-09,Active,Unsecured,Branch,526507.0,1957493.0,0.0,Medium
+670,38,8,Vehicle Loan,1477000,8.82,63,29374,2024-03-19,Rejected,,,Secured,DSA Partner,,,,
+671,377,8,Home Loan,2731000,10.41,168,30941,2024-03-13,Rejected,,,Secured,Online,,,,
+672,479,5,Education Loan,1558000,11.6,55,36655,2024-07-20,Rejected,,,Unsecured,Branch,,,,
+673,264,8,Personal Loan,419000,11.59,30,16154,2024-01-20,Approved,2024-01-29,Active,Unsecured,Branch,177694.0,241306.0,0.0,Medium
+674,292,4,Home Loan,7204000,9.72,230,69168,2024-05-27,Approved,2024-06-03,Active,Secured,Branch,484176.0,6719824.0,0.0,Medium
+675,114,6,Personal Loan,863000,9.35,31,31443,2024-10-18,Rejected,,,Unsecured,Branch,,,,
+676,348,1,Agriculture Loan,914000,10.19,19,52293,2024-01-30,Rejected,,,Secured,Branch,,,,
+677,296,7,Agriculture Loan,213000,9.99,60,4524,2023-12-23,Approved,2024-01-01,Active,Secured,Online,54288.0,158712.0,0.0,High
+678,360,7,Business Loan,2629000,11.07,43,74343,2024-05-04,Approved,2024-05-19,Active,Secured,Online,520401.0,2108599.0,0.0,High
+679,96,3,Personal Loan,799000,11.04,41,23482,2024-11-28,Approved,2024-12-03,Active,Unsecured,Branch,0.0,799000.0,0.0,Medium
+680,457,2,Education Loan,2237000,11.47,85,38559,2024-02-12,Pending,,,Unsecured,DSA Partner,,,,
+681,23,2,Vehicle Loan,479000,10.35,36,15534,2024-03-09,Approved,2024-03-17,Active,Secured,Online,139806.0,339194.0,0.0,High
+682,73,7,Education Loan,1142000,11.29,88,19139,2023-04-02,Approved,2023-04-13,Active,Unsecured,Branch,382780.0,759220.0,0.0,High
+683,78,4,Agriculture Loan,862000,8.26,37,26469,2024-12-16,Approved,2024-12-20,Active,Secured,Online,0.0,862000.0,0.0,Medium
+684,75,7,Vehicle Loan,1280000,7.97,65,24312,2023-10-23,Approved,2023-10-27,Active,Secured,Branch,340368.0,939632.0,0.0,Medium
+685,90,3,Vehicle Loan,920000,8.93,31,33341,2024-04-06,Approved,2024-04-11,Active,Secured,DSA Partner,266728.0,653272.0,0.0,Low
+686,16,4,Personal Loan,825000,12.85,38,26540,2024-03-27,Rejected,,,Unsecured,Online,,,,
+687,100,3,Home Loan,3373000,11.78,130,46042,2024-01-22,Approved,2024-01-25,Active,Secured,Online,506462.0,2866538.0,0.0,High
+688,95,2,Home Loan,3351000,8.4,154,35624,2023-01-08,Approved,2023-01-22,Active,Secured,Online,819352.0,2531648.0,0.0,Low
+689,138,7,Education Loan,1914000,9.97,70,36170,2024-05-12,Approved,2024-05-19,Active,Unsecured,DSA Partner,253190.0,1660810.0,0.0,Medium
+690,374,6,Business Loan,4213000,9.14,58,90131,2024-11-12,Approved,2024-11-23,Active,Secured,DSA Partner,90131.0,4122869.0,12.0,High
+691,137,1,Vehicle Loan,612000,9.79,68,11761,2024-02-16,Approved,2024-02-20,Active,Secured,Branch,117610.0,494390.0,4.0,Medium
+692,52,4,Personal Loan,712000,12.31,51,17999,2024-12-03,Rejected,,,Unsecured,Online,,,,
+693,113,7,Education Loan,2174000,12.97,36,73219,2024-10-15,Rejected,,,Unsecured,DSA Partner,,,,
+694,79,1,Education Loan,1899000,10.19,41,55041,2023-11-30,Approved,2023-12-05,Active,Unsecured,Online,715533.0,1183467.0,0.0,Medium
+695,385,6,Vehicle Loan,827000,7.0,83,12598,2024-05-02,Rejected,,,Secured,DSA Partner,,,,
+696,494,2,Business Loan,4322000,9.34,49,106429,2024-09-13,Approved,2024-09-17,Active,Secured,DSA Partner,319287.0,4002713.0,0.0,High
+697,6,9,Home Loan,3778000,11.29,183,43357,2023-03-31,Approved,2023-04-12,Active,Secured,DSA Partner,867140.0,2910860.0,0.0,High
+698,323,2,Vehicle Loan,1215000,9.75,58,26353,2023-09-04,Approved,2023-09-08,Active,Secured,Branch,421648.0,793352.0,0.0,Medium
+699,314,1,Home Loan,7696000,9.49,238,71889,2023-12-01,Rejected,,,Secured,Online,,,,
+700,100,4,Business Loan,2515000,10.93,72,47780,2024-11-17,Approved,2024-11-21,Active,Secured,Branch,47780.0,2467220.0,0.0,High
+701,67,6,Gold Loan,298000,7.63,35,9523,2024-08-12,Approved,2024-08-23,Active,Secured,Online,38092.0,259908.0,0.0,Medium
+702,362,7,Education Loan,862000,10.71,107,12539,2024-03-23,Rejected,,,Unsecured,Branch,,,,
+703,384,2,Personal Loan,964000,12.44,19,56159,2023-04-02,Approved,2023-04-13,Closed,Unsecured,Online,1067021.0,0.0,0.0,High
+704,210,2,Education Loan,936000,10.27,52,22377,2023-11-17,Rejected,,,Unsecured,Online,,,,
+705,24,1,Personal Loan,210000,10.16,49,5253,2024-07-02,Approved,2024-07-10,Active,Unsecured,Online,26265.0,183735.0,0.0,High
+706,208,3,Vehicle Loan,719000,10.2,62,14967,2024-08-27,Approved,2024-09-04,Default,Secured,Branch,14967.0,704033.0,51.0,High
+707,251,5,Gold Loan,487000,10.93,21,25584,2024-11-27,Approved,2024-12-08,Active,Secured,DSA Partner,0.0,487000.0,0.0,Medium
+708,276,1,Education Loan,1601000,13.23,75,31485,2024-05-29,Rejected,,,Unsecured,Branch,,,,
+709,135,10,Vehicle Loan,917000,10.55,77,16441,2023-08-09,Approved,2023-08-22,Active,Secured,Branch,263056.0,653944.0,2.0,High
+710,251,4,Gold Loan,153000,9.56,35,5026,2023-08-19,Pending,,,Secured,Branch,,,,
+711,286,3,Gold Loan,228000,8.03,29,8675,2024-02-06,Approved,2024-02-21,Active,Secured,Branch,86750.0,141250.0,0.0,Medium
+712,193,7,Personal Loan,852000,11.35,55,19939,2024-04-29,Rejected,,,Unsecured,Online,,,,
+713,191,7,Home Loan,3290000,11.97,213,37324,2023-10-17,Approved,2023-10-22,Active,Secured,Branch,522536.0,2767464.0,0.0,High
+714,65,10,Gold Loan,134000,10.23,7,19801,2024-12-27,Approved,2025-01-08,Active,Secured,Online,0.0,134000.0,0.0,High
+715,291,3,Home Loan,7531000,8.49,222,67365,2023-07-20,Approved,2023-07-22,Active,Secured,Online,1145205.0,6385795.0,0.0,Medium
+716,428,3,Personal Loan,927000,9.7,39,27807,2024-11-26,Pending,,,Unsecured,DSA Partner,,,,
+717,272,2,Personal Loan,382000,10.49,42,10906,2023-07-03,Rejected,,,Unsecured,Branch,,,,
+718,161,9,Education Loan,1887000,12.42,111,28673,2024-03-20,Rejected,,,Unsecured,Online,,,,
+719,225,7,Personal Loan,575000,11.64,19,33283,2023-09-04,Approved,2023-09-10,Active,Unsecured,Branch,499245.0,75755.0,0.0,Medium
+720,60,2,Business Loan,3191000,9.56,60,67110,2023-10-09,Approved,2023-10-18,Active,Secured,Branch,939540.0,2251460.0,0.0,High
+721,225,9,Personal Loan,566000,10.84,49,14346,2024-08-09,Rejected,,,Unsecured,Online,,,,
+722,69,2,Business Loan,4750000,10.03,35,157094,2024-01-29,Approved,2024-02-10,Active,Secured,Branch,1570940.0,3179060.0,0.0,Medium
+723,90,2,Business Loan,1324000,7.95,80,21374,2023-07-09,Approved,2023-07-22,Default,Secured,Online,170992.0,1153008.0,65.0,High
+724,121,9,Vehicle Loan,987000,8.58,57,21144,2024-08-21,Approved,2024-09-05,Active,Secured,Branch,63432.0,923568.0,0.0,High
+725,128,2,Home Loan,5363000,9.7,196,54625,2024-12-12,Approved,2024-12-22,Active,Secured,Branch,0.0,5363000.0,0.0,Medium
+726,81,4,Education Loan,2363000,8.1,47,58840,2024-07-29,Approved,2024-08-12,Active,Unsecured,Branch,235360.0,2127640.0,0.0,Low
+727,271,9,Home Loan,5910000,8.03,240,49544,2024-11-04,Approved,2024-11-10,Active,Secured,Branch,49544.0,5860456.0,17.0,Medium
+728,382,9,Vehicle Loan,712000,8.37,60,14563,2024-05-17,Approved,2024-05-27,Active,Secured,Online,101941.0,610059.0,0.0,Low
+729,426,2,Education Loan,1071000,11.01,41,31460,2023-08-31,Approved,2023-09-04,Active,Unsecured,Branch,503360.0,567640.0,0.0,Medium
+730,227,9,Home Loan,3861000,8.86,165,40554,2023-10-12,Approved,2023-10-23,Active,Secured,Branch,567756.0,3293244.0,0.0,Medium
+731,430,3,Personal Loan,352000,11.02,17,22458,2023-09-18,Approved,2023-10-01,Active,Unsecured,Online,336870.0,15130.0,0.0,Medium
+732,427,4,Business Loan,1464000,12.18,84,25984,2024-11-04,Rejected,,,Secured,Online,,,,
+733,89,3,Personal Loan,471000,11.76,21,24924,2023-11-20,Rejected,,,Unsecured,Branch,,,,
+734,394,1,Agriculture Loan,111000,10.02,27,4609,2023-03-21,Approved,2023-03-31,Default,Secured,Branch,46090.0,64910.0,35.0,High
+735,127,2,Personal Loan,575000,12.79,33,20759,2023-10-07,Approved,2023-10-21,Active,Unsecured,DSA Partner,290626.0,284374.0,0.0,High
+736,325,4,Personal Loan,620000,11.25,18,37593,2023-05-07,Approved,2023-05-20,Closed,Unsecured,Online,676674.0,0.0,0.0,Medium
+737,353,8,Home Loan,3450000,10.58,164,39866,2024-12-18,Approved,2024-12-24,Active,Secured,Branch,0.0,3450000.0,0.0,Medium
+738,135,6,Agriculture Loan,564000,10.72,36,18389,2023-07-05,Approved,2023-07-18,Active,Secured,Online,312613.0,251387.0,0.0,High
+739,459,7,Vehicle Loan,1150000,8.51,32,40296,2023-09-23,Approved,2023-10-03,Active,Secured,Branch,604440.0,545560.0,0.0,Medium
+740,168,5,Home Loan,4119000,10.13,212,41806,2024-10-16,Rejected,,,Secured,Online,,,,
+741,497,4,Business Loan,4572000,10.94,65,93536,2024-12-24,Approved,2025-01-02,Active,Secured,Branch,0.0,4572000.0,0.0,High
+742,455,7,Vehicle Loan,327000,10.2,69,6283,2023-08-23,Approved,2023-09-07,NPA,Secured,DSA Partner,31415.0,295585.0,251.0,High
+743,300,2,Home Loan,7190000,10.91,150,88013,2023-04-06,Approved,2023-04-08,Default,Secured,Online,704104.0,6485896.0,90.0,High
+744,499,1,Agriculture Loan,996000,9.03,39,29564,2024-11-24,Approved,2024-12-07,Active,Secured,DSA Partner,0.0,996000.0,0.0,Medium
+745,194,9,Business Loan,1495000,9.07,63,29914,2023-01-15,Approved,2023-01-30,Active,Secured,Online,688022.0,806978.0,0.0,High
+746,283,6,Personal Loan,235000,10.48,59,5113,2024-11-08,Rejected,,,Unsecured,DSA Partner,,,,
+747,242,9,Business Loan,1485000,9.25,17,93537,2024-09-13,Approved,2024-09-17,Active,Secured,DSA Partner,280611.0,1204389.0,0.0,Medium
+748,453,3,Home Loan,4696000,8.45,227,41508,2023-05-17,Approved,2023-05-19,Active,Secured,DSA Partner,788652.0,3907348.0,0.0,Medium
+749,47,6,Gold Loan,483000,8.59,13,39042,2024-07-06,Rejected,,,Secured,DSA Partner,,,,
+750,40,5,Personal Loan,589000,8.56,30,21878,2023-09-29,Approved,2023-10-12,Active,Unsecured,Branch,306292.0,282708.0,0.0,Low
+751,147,9,Gold Loan,312000,8.2,7,45798,2024-04-19,Rejected,,,Secured,DSA Partner,,,,
+752,340,1,Personal Loan,643000,11.99,51,16153,2024-04-16,Approved,2024-04-23,Default,Unsecured,Branch,48459.0,594541.0,77.0,High
+753,472,6,Home Loan,7112000,9.04,175,73283,2024-05-18,Approved,2024-05-28,Active,Secured,DSA Partner,512981.0,6599019.0,0.0,Medium
+754,475,1,Home Loan,5244000,11.53,204,58736,2023-09-14,Approved,2023-09-22,Active,Secured,Branch,881040.0,4362960.0,0.0,High
+755,178,5,Home Loan,5775000,12.7,176,72483,2024-11-03,Rejected,,,Secured,Branch,,,,
+756,456,6,Business Loan,4324000,8.82,12,377779,2024-01-03,Rejected,,,Secured,Online,,,,
+757,291,2,Home Loan,5672000,8.94,125,69894,2023-05-17,Approved,2023-05-30,Active,Secured,Branch,1327986.0,4344014.0,0.0,Medium
+758,48,8,Agriculture Loan,252000,9.92,29,9808,2023-05-02,Approved,2023-05-12,Active,Secured,Branch,186352.0,65648.0,0.0,High
+759,449,7,Vehicle Loan,293000,9.93,83,4894,2024-02-03,Approved,2024-02-06,Active,Secured,Online,48940.0,244060.0,0.0,High
+760,241,4,Home Loan,5189000,10.56,226,52976,2023-12-17,Approved,2023-12-28,Active,Secured,Branch,635712.0,4553288.0,0.0,High
+761,1,2,Business Loan,896000,10.07,43,24908,2024-09-24,Approved,2024-10-04,Active,Secured,DSA Partner,49816.0,846184.0,0.0,High
+762,473,4,Education Loan,1504000,12.11,90,25511,2023-07-23,Approved,2023-08-06,Active,Unsecured,Online,433687.0,1070313.0,0.0,High
+763,421,4,Agriculture Loan,399000,11.81,49,10302,2024-10-06,Pending,,,Secured,Branch,,,,
+764,293,3,Personal Loan,557000,12.35,29,22313,2023-07-16,Rejected,,,Unsecured,Branch,,,,
+765,192,10,Home Loan,2950000,7.9,230,24933,2023-02-22,Approved,2023-03-04,Active,Secured,Branch,548526.0,2401474.0,21.0,Medium
+766,16,7,Vehicle Loan,1158000,10.83,56,26433,2024-03-13,Rejected,,,Secured,Branch,,,,
+767,365,5,Personal Loan,190000,11.29,34,6555,2024-12-29,Approved,2025-01-05,Active,Unsecured,Branch,0.0,190000.0,0.0,High
+768,186,6,Home Loan,4189000,10.84,180,47192,2023-10-14,Rejected,,,Secured,Branch,,,,
+769,36,3,Personal Loan,334000,11.89,43,9577,2024-01-08,Approved,2024-01-11,Active,Unsecured,Online,105347.0,228653.0,0.0,Medium
+770,247,3,Personal Loan,937000,13.31,59,21725,2024-01-06,Rejected,,,Unsecured,Online,,,,
+771,469,10,Personal Loan,546000,10.97,53,13044,2023-10-10,Approved,2023-10-18,Active,Unsecured,Online,182616.0,363384.0,0.0,Medium
+772,245,2,Home Loan,2560000,9.0,236,23173,2024-11-01,Rejected,,,Secured,Branch,,,,
+773,70,8,Agriculture Loan,383000,9.53,16,25585,2024-07-13,Approved,2024-07-19,Active,Secured,Online,127925.0,255075.0,0.0,High
+774,92,1,Home Loan,5476000,11.71,173,65677,2024-07-17,Rejected,,,Secured,DSA Partner,,,,
+775,188,9,Agriculture Loan,914000,9.74,35,30104,2024-04-04,Approved,2024-04-07,Active,Secured,Online,240832.0,673168.0,0.0,High
+776,214,9,Business Loan,4079000,8.33,33,138730,2024-09-05,Approved,2024-09-09,Active,Secured,DSA Partner,416190.0,3662810.0,0.0,High
+777,77,4,Business Loan,3260000,10.72,62,68707,2024-05-21,Rejected,,,Secured,DSA Partner,,,,
+778,92,2,Home Loan,3253000,12.52,216,37974,2024-06-05,Approved,2024-06-19,Active,Secured,Branch,227844.0,3025156.0,0.0,High
+779,226,3,Education Loan,1436000,9.13,111,19205,2024-12-14,Approved,2024-12-28,Active,Unsecured,Online,0.0,1436000.0,0.0,Low
+780,299,5,Gold Loan,213000,7.34,15,14904,2024-12-26,Approved,2024-12-29,Active,Secured,Branch,0.0,213000.0,0.0,Low
+781,129,3,Agriculture Loan,371000,9.53,29,14373,2023-05-17,Approved,2023-05-31,NPA,Secured,Online,158103.0,212897.0,198.0,High
+782,245,1,Education Loan,2190000,11.06,116,30815,2024-09-11,Rejected,,,Unsecured,Branch,,,,
+783,56,9,Personal Loan,256000,9.51,20,13891,2024-02-23,Rejected,,,Unsecured,Branch,,,,
+784,213,1,Education Loan,2313000,10.73,37,73700,2023-12-31,Approved,2024-01-06,Active,Unsecured,DSA Partner,884400.0,1428600.0,0.0,High
+785,140,10,Home Loan,6107000,8.09,215,53878,2024-12-05,Approved,2024-12-17,Active,Secured,Online,0.0,6107000.0,0.0,Medium
+786,492,8,Personal Loan,857000,10.69,29,33663,2023-07-28,Approved,2023-08-11,Active,Unsecured,Branch,538608.0,318392.0,0.0,High
+787,138,7,Personal Loan,82000,10.43,42,2338,2023-04-06,Approved,2023-04-15,Active,Unsecured,Online,46760.0,35240.0,0.0,Medium
+788,260,3,Education Loan,1480000,12.39,38,47284,2023-11-14,Approved,2023-11-18,Active,Unsecured,Branch,614692.0,865308.0,0.0,High
+789,3,2,Vehicle Loan,541000,10.58,53,12821,2024-10-22,Rejected,,,Secured,Branch,,,,
+790,144,9,Home Loan,6797000,9.92,216,67610,2023-01-13,Approved,2023-01-21,Active,Secured,Online,1555030.0,5241970.0,0.0,High
+791,452,1,Home Loan,5897000,9.0,218,55019,2023-03-27,Approved,2023-04-08,Active,Secured,DSA Partner,1155399.0,4741601.0,26.0,Medium
+792,182,2,Vehicle Loan,370000,9.77,76,6548,2023-12-13,Rejected,,,Secured,Branch,,,,
+793,100,3,Vehicle Loan,397000,10.81,60,8594,2024-03-30,Rejected,,,Secured,Branch,,,,
+794,330,8,Home Loan,5591000,10.15,127,71992,2024-07-10,Approved,2024-07-22,Active,Secured,Branch,359960.0,5231040.0,0.0,Medium
+795,333,5,Home Loan,7354000,9.17,233,67682,2024-03-01,Approved,2024-03-06,Active,Secured,Branch,676820.0,6677180.0,0.0,Medium
+796,315,5,Personal Loan,306000,10.85,55,7085,2024-01-29,Pending,,,Unsecured,Online,,,,
+797,60,2,Vehicle Loan,1150000,8.75,31,41581,2023-08-18,Approved,2023-08-24,Active,Secured,Branch,665296.0,484704.0,0.0,High
+798,317,2,Gold Loan,121000,7.91,25,5265,2023-06-04,Approved,2023-06-14,Active,Secured,Branch,94770.0,26230.0,0.0,Low
+799,448,5,Education Loan,769000,10.96,72,14621,2023-12-23,Rejected,,,Unsecured,Branch,,,,
+800,325,8,Education Loan,2194000,11.6,69,43719,2024-12-29,Rejected,,,Unsecured,Online,,,,

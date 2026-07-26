@@ -1,0 +1,11 @@
+branch_id,branch_name,city,state,region,branch_manager,branch_opened_year
+1,Connaught Place Branch,New Delhi,Delhi,North,Rohit Malhotra,2010
+2,Andheri Branch,Mumbai,Maharashtra,West,Sneha Kulkarni,2008
+3,Koramangala Branch,Bangalore,Karnataka,South,Arjun Reddy,2012
+4,T Nagar Branch,Chennai,Tamil Nadu,South,Priya Subramaniam,2011
+5,Salt Lake Branch,Kolkata,West Bengal,East,Debashish Roy,2009
+6,Banjara Hills Branch,Hyderabad,Telangana,South,Kiran Rao,2013
+7,Shivaji Nagar Branch,Pune,Maharashtra,West,Amit Deshmukh,2014
+8,C-Scheme Branch,Jaipur,Rajasthan,North,Neha Sharma,2015
+9,Hazratganj Branch,Lucknow,Uttar Pradesh,North,Vikram Singh,2016
+10,Navrangpura Branch,Ahmedabad,Gujarat,West,Falguni Patel,2012
